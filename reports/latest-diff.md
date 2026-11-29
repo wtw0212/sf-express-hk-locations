@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-11-28 14:49 (HKT UTC+8)`
+> **Last Updated**: `2026-11-29 14:12 (HKT UTC+8)`
 
 ---
 
@@ -8,15 +8,15 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Previous total** | 1628 |
+| **Previous total** | 1629 |
 | **Current total** | 1629 |
 | **Stores** | 139 |
 | **Lockers** | 1039 |
 | **Partners** | 451 |
-| **Added** | 2 |
-| **Removed** | 1 |
+| **Added** | 0 |
+| **Removed** | 0 |
 | **Updated** | 0 |
-| **Unchanged** | 1627 |
+| **Unchanged** | 1629 |
 
 ---
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1628 | 1629 | +1 | +0.06% | previous_locations_feed | ✅ PASS |
+| total | 1629 | 1629 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | lockers | 1039 | 1039 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| partners | 450 | 451 | +1 | +0.22% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1624 | 1625 | +1 | +0.06% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1622 | 1623 | +1 | +0.06% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| partners | 451 | 451 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| tcCodes | 1625 | 1625 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1623 | 1623 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -96,16 +96,15 @@
 
 ---
 
-## Added Locations (2)
+## Added Locations (0)
 
-- `852GA3014` [順豐合作點] 合作店 荃豐自提點 -- 新界荃灣西樓角路138-168號荃豐中心商場地下A10*荃豐自提點（14:00-15:00午休）
-- `H852FE86P` [順豐智能櫃] 自助櫃 馬鞍山恆安邨巴士總站(二號櫃) -- 香港馬鞍山恆安邨巴士總站對出位置(二號櫃)*
+*(No added locations)*
 
 ---
 
-## Removed Locations (1)
+## Removed Locations (0)
 
-- `H852FE04P` [順豐智能櫃] 自助櫃 大圍新翠商場 -- 大圍新翠商場2樓(稻香酒樓轉彎,診所對面)*
+*(No removed locations)*
 
 ---
 

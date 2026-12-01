@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-11-30 14:52 (HKT UTC+8)`
+> **Last Updated**: `2026-12-01 22:54 (HKT UTC+8)`
 
 ---
 
@@ -9,14 +9,14 @@
 | Metric | Count |
 | :--- | :--- |
 | **Previous total** | 1629 |
-| **Current total** | 1629 |
+| **Current total** | 1626 |
 | **Stores** | 139 |
-| **Lockers** | 1039 |
+| **Lockers** | 1036 |
 | **Partners** | 451 |
 | **Added** | 0 |
-| **Removed** | 0 |
-| **Updated** | 0 |
-| **Unchanged** | 1629 |
+| **Removed** | 3 |
+| **Updated** | 1 |
+| **Unchanged** | 1625 |
 
 ---
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1629 | 1629 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| total | 1629 | 1626 | -3 | -0.18% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| lockers | 1039 | 1039 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| lockers | 1039 | 1036 | -3 | -0.29% | previous_locations_feed | ✅ PASS |
 | partners | 451 | 451 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1625 | 1625 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1623 | 1623 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| tcCodes | 1625 | 1622 | -3 | -0.18% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1623 | 1620 | -3 | -0.18% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -39,20 +39,20 @@
 | :--- | :--- |
 | TC API areas | 112/112 succeeded |
 | EN API areas | 112/112 succeeded |
-| TC unique codes | 1625 |
-| EN unique codes | 1623 |
+| TC unique codes | 1622 |
+| EN unique codes | 1620 |
 | Partner PDF HTTP Success | 8/8 |
 | Partner PDF Parser Completed | 8/8 |
 | Partner PDF Semantic Success | 5/8 |
 | Partner PDF Quality Failures | 3 |
-| Valid Partner PDF Records | 417 |
+| Valid Partner PDF Records | 418 |
 | Quarantined PDF Records | 11 |
 | PDF Quarantine Ratio | 2.6% |
 | SSR records | 190 |
 | Bilingual match rate | 99.9% |
-| District resolved | 1629 |
+| District resolved | 1626 |
 | District unresolved | 0 |
-| With English data | 1623 |
+| With English data | 1620 |
 | Missing English | 6 |
 
 ---
@@ -88,10 +88,10 @@
 
 ## Pipeline Execution Warnings (5)
 
-- ⚠️ Partner PDF overall quarantine ratio 2.6% exceeds warning threshold 1% (11/428 quarantined)
+- ⚠️ Partner PDF overall quarantine ratio 2.6% exceeds warning threshold 1% (11/429 quarantined)
 - ⚠️ Partner PDF 'OK_KLN_TC' quarantine ratio 6.7% exceeds warning threshold 1%
 - ⚠️ Partner PDF 'ASP_HK_TC' quarantine ratio 4.5% exceeds warning threshold 1%
-- ⚠️ Partner PDF 'ASP_NT_TC' quarantine ratio 4.9% exceeds warning threshold 1%
+- ⚠️ Partner PDF 'ASP_NT_TC' quarantine ratio 4.8% exceeds warning threshold 1%
 - ⚠️ Quarantined 4 corrupted or ambiguous partner PDF records (reasons: SERVICE_CODE_MISMATCH)
 
 ---
@@ -102,12 +102,16 @@
 
 ---
 
-## Removed Locations (0)
+## Removed Locations (3)
 
-*(No removed locations)*
+- `H852FB03P` [順豐智能櫃] 自助櫃 大埔科學園一期2E座 -- 大埔科學園一期2E座地下*
+- `H852FB06P` [順豐智能櫃] 自助櫃 大埔科學園二期18E座 -- 大埔科學園二期18E座地下*
+- `H852FB15P` [順豐智能櫃] 自助櫃 大埔科學園三期19W座(二號櫃) -- 大埔科學園三期19W座地下(二號櫃)*
 
 ---
 
-## Updated Locations (0)
+## Updated Locations (1)
 
-*(No updated locations)*
+- `852PC3003` 合作店 rainbow pet shop
+  - business_hours: `"12:00-20:30 周六:12:00-20:00 周日:12:00-20:00 節假日:12:00-20:00"` -> `"12:00-20:00 周六:12:00-20:00 周日:12:00-20:00 節假日:12:00-20:00"`
+  - business_hours_en: `"12:00-20:30"` -> `"12:00-20:00"`

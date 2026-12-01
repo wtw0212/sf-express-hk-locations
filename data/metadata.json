@@ -1,20 +1,20 @@
 {
   "schema_version": 3,
-  "source_retrieved_at": "2026-11-30 14:52 (HKT UTC+8)",
-  "generated_at": "2026-11-30 14:52 (HKT UTC+8)",
-  "retrieved_at": "2026-11-30 14:52 (HKT UTC+8)",
+  "source_retrieved_at": "2026-12-01 22:54 (HKT UTC+8)",
+  "generated_at": "2026-12-01 22:54 (HKT UTC+8)",
+  "retrieved_at": "2026-12-01 22:54 (HKT UTC+8)",
   "counts": {
-    "total": 1629,
+    "total": 1626,
     "stores": 139,
-    "lockers": 1039,
+    "lockers": 1036,
     "partners": 451
   },
   "count_deltas": {
     "total": {
       "previous": 1629,
-      "current": 1629,
-      "delta": 0,
-      "delta_pct": 0,
+      "current": 1626,
+      "delta": -3,
+      "delta_pct": -0.18,
       "baseline_available": true,
       "baseline_source": "previous_locations_feed",
       "gate_result": "pass"
@@ -30,9 +30,9 @@
     },
     "lockers": {
       "previous": 1039,
-      "current": 1039,
-      "delta": 0,
-      "delta_pct": 0,
+      "current": 1036,
+      "delta": -3,
+      "delta_pct": -0.29,
       "baseline_available": true,
       "baseline_source": "previous_locations_feed",
       "gate_result": "pass"
@@ -48,18 +48,18 @@
     },
     "tcCodes": {
       "previous": 1625,
-      "current": 1625,
-      "delta": 0,
-      "delta_pct": 0,
+      "current": 1622,
+      "delta": -3,
+      "delta_pct": -0.18,
       "baseline_available": true,
       "baseline_source": "previous_metadata.coverage.tc_record_count",
       "gate_result": "pass"
     },
     "enCodes": {
       "previous": 1623,
-      "current": 1623,
-      "delta": 0,
-      "delta_pct": 0,
+      "current": 1620,
+      "delta": -3,
+      "delta_pct": -0.18,
       "baseline_available": true,
       "baseline_source": "previous_metadata.coverage.en_record_count",
       "gate_result": "pass"
@@ -87,9 +87,9 @@
       "semantic_success_count": 5,
       "partial_quality_failure_count": 3,
       "failed_count": 0,
-      "valid_record_count": 417,
+      "valid_record_count": 418,
       "quarantined_record_count": 11,
-      "quarantine_ratio": 0.0257,
+      "quarantine_ratio": 0.0256,
       "cross_pdf_duplicate_conflict_count": 0,
       "status": "partial_parse_quality_failure",
       "errors": [],
@@ -205,13 +205,13 @@
           "semantic_ok": false,
           "within_quality_threshold": true,
           "attempts": 1,
-          "raw_code_count": 64,
-          "candidate_count": 61,
-          "valid_record_count": 58,
+          "raw_code_count": 65,
+          "candidate_count": 62,
+          "valid_record_count": 59,
           "quarantined_record_count": 3,
           "duplicate_code_count": 0,
           "duplicate_conflict_count": 0,
-          "quarantine_ratio": 0.0492
+          "quarantine_ratio": 0.0484
         },
         {
           "source_key": "ASP_ISLANDS_TC",
@@ -244,17 +244,17 @@
       "pdf_partner"
     ],
     "counts": {
-      "api_canonical_count": 1625,
+      "api_canonical_count": 1622,
       "ssr_only_count": 2,
       "reviewed_pdf_supplement_count": 2,
       "unreviewed_pdf_candidate_count": 6
     }
   },
   "coverage": {
-    "tc_record_count": 1625,
-    "en_record_count": 1623,
-    "bilingual_match_rate": 0.9987692307692307,
-    "district_resolved_count": 1629,
+    "tc_record_count": 1622,
+    "en_record_count": 1620,
+    "bilingual_match_rate": 0.998766954377312,
+    "district_resolved_count": 1626,
     "district_unresolved_count": 0
   },
   "quality": {
@@ -280,16 +280,16 @@
   },
   "source_integrity": {
     "api_tc": {
-      "raw_snapshot_sha256": "085f0c17a069ffa893069a4e723e85659bf5690ab74eae7e36d9b52076e8dd3a",
-      "semantic_sha256": "b5a220e4ff61e910fa0da45a4351728e8f930c0bbb6cf32729e63232bc1e49b6",
-      "record_count": 1625,
+      "raw_snapshot_sha256": "556412454c4ce9330927531144e092d54d16898eb70bcd02c251d5500f47b283",
+      "semantic_sha256": "b888e1ccf7186fc812d609b5c79301c621972d2916bd79b59d514a8791b53dbc",
+      "record_count": 1622,
       "duplicate_codes": [],
       "record_hashes_ref": "/sources/api_tc/record_hashes"
     },
     "api_en": {
-      "raw_snapshot_sha256": "48892c0fb5b437001f8f14eb976e688073eb9b2cfea43e3761c72cfa4892f82e",
-      "semantic_sha256": "7bca82b89dd70b6433e25494eb692c294dbaf900eda86e092375198203b09b2b",
-      "record_count": 1623,
+      "raw_snapshot_sha256": "9f3722dfaabd4f83aefb77c41d189b3e4f5dec1decde3c3e1cc9a39a7b501c6e",
+      "semantic_sha256": "3f5c2aab2f753770db9daf23d263f954568988c4e44b947b904e915c987f3e23",
+      "record_count": 1620,
       "duplicate_codes": [],
       "record_hashes_ref": "/sources/api_en/record_hashes"
     },
@@ -780,12 +780,12 @@
       "duplicate_codes": []
     },
     "canonical": {
-      "semantic_sha256": "3e1fceec49c869f8dd9884480a9bc93eff518d2f31d7f9fe518f44289f9668c7",
-      "record_count": 1629,
+      "semantic_sha256": "7f292144d0c850c5013ffb7b2e100316cce6e14e4a0d292a11a97c599db1ed1e",
+      "record_count": 1626,
       "duplicate_codes": []
     },
     "partner_pdf": {
-      "semantic_sha256": "2449fc52e144bd3cea195caec0b21de04b3f7f066fdc0fc9815fccb5d6d90c8c",
+      "semantic_sha256": "80fe8a219b8d5902f9bd13d6222ffa431151ee7bc791cfa22fe6e5fea355020b",
       "document_count": 8
     }
   }

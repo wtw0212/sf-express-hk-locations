@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-01 22:54 (HKT UTC+8)`
+> **Last Updated**: `2026-12-03 04:37 (HKT UTC+8)`
 
 ---
 
@@ -8,15 +8,15 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Previous total** | 1629 |
-| **Current total** | 1626 |
+| **Previous total** | 1626 |
+| **Current total** | 1625 |
 | **Stores** | 139 |
 | **Lockers** | 1036 |
-| **Partners** | 451 |
-| **Added** | 0 |
-| **Removed** | 3 |
-| **Updated** | 1 |
-| **Unchanged** | 1625 |
+| **Partners** | 450 |
+| **Added** | 1 |
+| **Removed** | 2 |
+| **Updated** | 0 |
+| **Unchanged** | 1624 |
 
 ---
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1629 | 1626 | -3 | -0.18% | previous_locations_feed | ✅ PASS |
+| total | 1626 | 1625 | -1 | -0.06% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| lockers | 1039 | 1036 | -3 | -0.29% | previous_locations_feed | ✅ PASS |
-| partners | 451 | 451 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1625 | 1622 | -3 | -0.18% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1623 | 1620 | -3 | -0.18% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| lockers | 1036 | 1036 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| partners | 451 | 450 | -1 | -0.22% | previous_locations_feed | ✅ PASS |
+| tcCodes | 1622 | 1621 | -1 | -0.06% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1620 | 1619 | -1 | -0.06% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -39,8 +39,8 @@
 | :--- | :--- |
 | TC API areas | 112/112 succeeded |
 | EN API areas | 112/112 succeeded |
-| TC unique codes | 1622 |
-| EN unique codes | 1620 |
+| TC unique codes | 1621 |
+| EN unique codes | 1619 |
 | Partner PDF HTTP Success | 8/8 |
 | Partner PDF Parser Completed | 8/8 |
 | Partner PDF Semantic Success | 5/8 |
@@ -50,9 +50,9 @@
 | PDF Quarantine Ratio | 2.6% |
 | SSR records | 190 |
 | Bilingual match rate | 99.9% |
-| District resolved | 1626 |
+| District resolved | 1625 |
 | District unresolved | 0 |
-| With English data | 1620 |
+| With English data | 1619 |
 | Missing English | 6 |
 
 ---
@@ -96,22 +96,19 @@
 
 ---
 
-## Added Locations (0)
+## Added Locations (1)
 
-*(No added locations)*
-
----
-
-## Removed Locations (3)
-
-- `H852FB03P` [順豐智能櫃] 自助櫃 大埔科學園一期2E座 -- 大埔科學園一期2E座地下*
-- `H852FB06P` [順豐智能櫃] 自助櫃 大埔科學園二期18E座 -- 大埔科學園二期18E座地下*
-- `H852FB15P` [順豐智能櫃] 自助櫃 大埔科學園三期19W座(二號櫃) -- 大埔科學園三期19W座地下(二號櫃)*
+- `852TA3003` [順豐合作點] 合作店 揚壹物流統一中心 -- 金鐘道95號統一中心2樓2041鋪 揚壹物流統一中心 (15:00-16:00午休)*
 
 ---
 
-## Updated Locations (1)
+## Removed Locations (2)
 
-- `852PC3003` 合作店 rainbow pet shop
-  - business_hours: `"12:00-20:30 周六:12:00-20:00 周日:12:00-20:00 節假日:12:00-20:00"` -> `"12:00-20:00 周六:12:00-20:00 周日:12:00-20:00 節假日:12:00-20:00"`
-  - business_hours_en: `"12:00-20:30"` -> `"12:00-20:00"`
+- `852BB3004` [順豐合作點] 合作點 業誠藥行 -- 九龍旺角廣東道991號地下(業誠藥行) *
+- `852MA3009` [順豐合作點] 合作店 花膠雜貨小店 -- 西營盤正街18號啟正中心20樓05室(花膠雜貨小店)*
+
+---
+
+## Updated Locations (0)
+
+*(No updated locations)*

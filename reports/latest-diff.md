@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-03 04:37 (HKT UTC+8)`
+> **Last Updated**: `2026-12-04 08:13 (HKT UTC+8)`
 
 ---
 
@@ -8,15 +8,15 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Previous total** | 1626 |
+| **Previous total** | 1625 |
 | **Current total** | 1625 |
 | **Stores** | 139 |
 | **Lockers** | 1036 |
 | **Partners** | 450 |
-| **Added** | 1 |
-| **Removed** | 2 |
+| **Added** | 0 |
+| **Removed** | 0 |
 | **Updated** | 0 |
-| **Unchanged** | 1624 |
+| **Unchanged** | 1625 |
 
 ---
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1626 | 1625 | -1 | -0.06% | previous_locations_feed | ✅ PASS |
+| total | 1625 | 1625 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | lockers | 1036 | 1036 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| partners | 451 | 450 | -1 | -0.22% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1622 | 1621 | -1 | -0.06% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1620 | 1619 | -1 | -0.06% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| partners | 450 | 450 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| tcCodes | 1621 | 1621 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1619 | 1619 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -96,16 +96,15 @@
 
 ---
 
-## Added Locations (1)
+## Added Locations (0)
 
-- `852TA3003` [順豐合作點] 合作店 揚壹物流統一中心 -- 金鐘道95號統一中心2樓2041鋪 揚壹物流統一中心 (15:00-16:00午休)*
+*(No added locations)*
 
 ---
 
-## Removed Locations (2)
+## Removed Locations (0)
 
-- `852BB3004` [順豐合作點] 合作點 業誠藥行 -- 九龍旺角廣東道991號地下(業誠藥行) *
-- `852MA3009` [順豐合作點] 合作店 花膠雜貨小店 -- 西營盤正街18號啟正中心20樓05室(花膠雜貨小店)*
+*(No removed locations)*
 
 ---
 

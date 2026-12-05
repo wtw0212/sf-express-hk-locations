@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "source_retrieved_at": "2026-12-04 08:13 (HKT UTC+8)",
-  "generated_at": "2026-12-04 08:13 (HKT UTC+8)",
-  "retrieved_at": "2026-12-04 08:13 (HKT UTC+8)",
+  "source_retrieved_at": "2026-12-05 14:36 (HKT UTC+8)",
+  "generated_at": "2026-12-05 14:36 (HKT UTC+8)",
+  "retrieved_at": "2026-12-05 14:36 (HKT UTC+8)",
   "counts": {
     "total": 1625,
     "stores": 139,
@@ -87,9 +87,9 @@
       "semantic_success_count": 5,
       "partial_quality_failure_count": 3,
       "failed_count": 0,
-      "valid_record_count": 418,
+      "valid_record_count": 417,
       "quarantined_record_count": 11,
-      "quarantine_ratio": 0.0256,
+      "quarantine_ratio": 0.0257,
       "cross_pdf_duplicate_conflict_count": 0,
       "status": "partial_parse_quality_failure",
       "errors": [],
@@ -188,9 +188,9 @@
           "semantic_ok": true,
           "within_quality_threshold": true,
           "attempts": 1,
-          "raw_code_count": 37,
-          "candidate_count": 37,
-          "valid_record_count": 37,
+          "raw_code_count": 36,
+          "candidate_count": 36,
+          "valid_record_count": 36,
           "quarantined_record_count": 0,
           "duplicate_code_count": 0,
           "duplicate_conflict_count": 0,
@@ -247,7 +247,7 @@
       "api_canonical_count": 1621,
       "ssr_only_count": 2,
       "reviewed_pdf_supplement_count": 2,
-      "unreviewed_pdf_candidate_count": 7
+      "unreviewed_pdf_candidate_count": 6
     }
   },
   "coverage": {
@@ -262,14 +262,14 @@
     "pipeline_warnings": 5,
     "record_flag_counts_by_severity": {
       "info": 60,
-      "warning": 245,
+      "warning": 246,
       "error": 0
     },
     "flag_counts_by_type": {
       "SOURCE_TC_EN_UNIT_CONFLICT": 38,
       "ENGLISH_FIELD_CONTAINS_CJK": 87,
       "SOURCE_TC_EN_STREET_NUMBER_CONFLICT": 93,
-      "SOURCE_TC_EN_BUSINESS_HOURS_CONFLICT": 19,
+      "SOURCE_TC_EN_BUSINESS_HOURS_CONFLICT": 20,
       "SOURCE_FORMATTING_ARTIFACT": 4,
       "DUPLICATE_ADDRESS_SUFFIX": 10,
       "ADMIN_DISTRICT_ALIAS_APPLIED": 42,
@@ -280,14 +280,14 @@
   },
   "source_integrity": {
     "api_tc": {
-      "raw_snapshot_sha256": "77383ee985a76769749dd8572c3d5595894f498919dee12fa6992d858377f9b3",
-      "semantic_sha256": "da415eab8ca7b14991ce2364a82cf18e5fc5429b39b9fd1819f654c9dbd9c338",
+      "raw_snapshot_sha256": "26bd82a379fa41d21d939b089bef9f9bb95a26e424abcd1d3840ddfe625cb0f1",
+      "semantic_sha256": "ffbd13cdb227c4044fb1c6faf7562a3573edcf75081aeadb2071d953cf13c7ef",
       "record_count": 1621,
       "duplicate_codes": [],
       "record_hashes_ref": "/sources/api_tc/record_hashes"
     },
     "api_en": {
-      "raw_snapshot_sha256": "a362f664934281a3923acb14054e455abfedac9deacbd6d983027151bc83b70e",
+      "raw_snapshot_sha256": "11f4c97e47546cf7f4da1f742efbbd27c3053fbb491b63dda45031920013fcb2",
       "semantic_sha256": "38aa5d0831f6e888b595ff7a34cbba27c1086a047a7c3d699662a5b4155a23be",
       "record_count": 1619,
       "duplicate_codes": [],
@@ -780,12 +780,12 @@
       "duplicate_codes": []
     },
     "canonical": {
-      "semantic_sha256": "6b3b7ab4778a68cb664b3826b28543f3eb739cc677f101decd2265c71ee36465",
+      "semantic_sha256": "d01e83c079af0bcb40c5da32bb0317fb9e4ce829c445a933f3d1d6cb583cb747",
       "record_count": 1625,
       "duplicate_codes": []
     },
     "partner_pdf": {
-      "semantic_sha256": "80fe8a219b8d5902f9bd13d6222ffa431151ee7bc791cfa22fe6e5fea355020b",
+      "semantic_sha256": "ffda5b5d448bbc0377cbec53c0def72d21cefb407118593e10eba7524c7e1afe",
       "document_count": 8
     }
   }

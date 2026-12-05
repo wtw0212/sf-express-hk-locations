@@ -1,66 +1,66 @@
 {
-  "source_retrieved_at": "2026-12-04 08:13 (HKT UTC+8)",
-  "generated_at": "2026-12-04 08:13 (HKT UTC+8)",
+  "source_retrieved_at": "2026-12-05 14:36 (HKT UTC+8)",
+  "generated_at": "2026-12-05 14:36 (HKT UTC+8)",
   "documents": {
     "OK_HK_TC": {
       "source_key": "OK_HK_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_HK_TC_810b70d735.pdf",
-      "document_retrieved_at": "2026-12-04T00:13:53.626Z",
+      "document_retrieved_at": "2026-12-05T06:37:29.061Z",
       "document_binary_sha256": "1fd5e9e291ab86b173d0c981f1d7d6a28d1afcecc8c8676f3caa14111567e54c",
       "extracted_text_sha256": "3298ce8ed680bd038dbae2bdd1dbfd462a8cb07247a2e4ebc0b84511f8b6e811"
     },
     "OK_KLN_TC": {
       "source_key": "OK_KLN_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_KLN_TC_fb9d070cdb.pdf",
-      "document_retrieved_at": "2026-12-04T00:13:53.771Z",
+      "document_retrieved_at": "2026-12-05T06:37:29.209Z",
       "document_binary_sha256": "a766e456c40e0736f7553bbcdccf69d1fe7af534ff65feadaa690b16ea7dcddb",
       "extracted_text_sha256": "9441a64fa0c82edc6bb2f6f41a38d55a790596a83822361d2ca21f2d362f663f"
     },
     "OK_NT_TC": {
       "source_key": "OK_NT_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_NT_TC_6df1516024.pdf",
-      "document_retrieved_at": "2026-12-04T00:13:53.916Z",
+      "document_retrieved_at": "2026-12-05T06:37:30.109Z",
       "document_binary_sha256": "c50052da2a64ce74d6eac3bceacb85ef0816637841df5b06b1db3b3c43280cc0",
       "extracted_text_sha256": "eb95bd589e2f26e24f4306d35a0a8c2de07dadd2ed6c77cb7f9e92395a4eebcd"
     },
     "OK_IL_TC": {
       "source_key": "OK_IL_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_IL_TC_78edfa0b85.pdf",
-      "document_retrieved_at": "2026-12-04T00:13:53.981Z",
+      "document_retrieved_at": "2026-12-05T06:37:30.181Z",
       "document_binary_sha256": "aa0139ed2295e719d1bb929cd193cd96a796352cbcc001e61f5845288d8bf6f6",
       "extracted_text_sha256": "f533a531a655c22a52b0d3b0bde1bde28773ec0b0dcdb9c9c4bb84566e8d4789"
     },
     "ASP_HK_TC": {
       "source_key": "ASP_HK_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_HK_TC_974ad5c1ba.pdf",
-      "document_retrieved_at": "2026-12-04T00:13:54.082Z",
+      "document_retrieved_at": "2026-12-05T06:37:30.305Z",
       "document_binary_sha256": "007ab2d42872f83c1e62c21549a69f6cb833879009a2cf652ff02f616c865c7a",
       "extracted_text_sha256": "1fe921121d12336f265dc9bd39ee065c97a241b72adba2136de897b144b444b6"
     },
     "ASP_KLN_TC": {
       "source_key": "ASP_KLN_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_KLN_TC_8c8e57432f.pdf",
-      "document_retrieved_at": "2026-12-04T00:13:54.189Z",
-      "document_binary_sha256": "e2b0867838e85eefa51d93a8c323c9f0f38e9bef7c10840791288ebf3539f181",
-      "extracted_text_sha256": "d571fb64f6d23b8186fff25165916bb34dd4e2f35737bbbdb2576d5cec8ac6a6"
+      "document_retrieved_at": "2026-12-05T06:37:30.418Z",
+      "document_binary_sha256": "f5da0cec46d3e7722dc610a5604afe190a993024d3cdfced302e56cfc346cf50",
+      "extracted_text_sha256": "067bdb5c2c95b125833f888e38a8a203805fa60fd7141a4ad2e2e0857bafd0d6"
     },
     "ASP_NT_TC": {
       "source_key": "ASP_NT_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_NT_TC_307f591507.pdf",
-      "document_retrieved_at": "2026-12-04T00:13:54.303Z",
+      "document_retrieved_at": "2026-12-05T06:37:30.581Z",
       "document_binary_sha256": "8bae30d2a8612d917f2a3aee925d84749f6f5682f361afe1b6dd4f8bd59211ea",
       "extracted_text_sha256": "4aa97c7aacccd1c076a538bbc29d1f3f28d8be553724a02cb4d307bab0c1be35"
     },
     "ASP_ISLANDS_TC": {
       "source_key": "ASP_ISLANDS_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_Islands_TC_aa3d66b729.pdf",
-      "document_retrieved_at": "2026-12-04T00:13:54.379Z",
+      "document_retrieved_at": "2026-12-05T06:37:30.669Z",
       "document_binary_sha256": "4c7efbac82092a3631acdf241b98fee6ab00308f55fe9570c443f25ddbbf4703",
       "extracted_text_sha256": "d5cdd55ac26073d4b1f3e73f89f3de52aa3421c3f6f9b8b58098cd8a1de63a1e"
     }
   },
   "summary": {
-    "parsed_pdf_record_count": 418,
+    "parsed_pdf_record_count": 417,
     "api_pdf_conflict_count": 409,
     "api_pdf_difference_count": 409,
     "reviewed_pdf_drift_count": 0,
@@ -76,7 +76,7 @@
       "formatting_difference": 1,
       "equivalent_difference": 127
     },
-    "new_pdf_only_candidate_count": 7,
+    "new_pdf_only_candidate_count": 6,
     "missing_reviewed_record_count": 0,
     "quarantined_record_count": 11
   },
@@ -12701,7 +12701,7 @@
       },
       "document_id": "ASP_KLN_TC",
       "parser_location": {
-        "row_index": 32,
+        "row_index": 31,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 旺角悟空開門自提點852BB3005旺角廣東道979號地鋪^852BB3005^取件 星期一至日: 09:00-18:00 星期六、公眾假期: 休息"
       }
     },
@@ -12738,7 +12738,7 @@
       },
       "document_id": "ASP_KLN_TC",
       "parser_location": {
-        "row_index": 33,
+        "row_index": 32,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 新蒲崗SO GOOD852J3026九龍新蒲崗寧遠街9號越秀廣場G29號鋪^852J3026^取件 星期一至六:11:00-20:00 星期日、公眾假期: 休息"
       }
     },
@@ -12775,7 +12775,7 @@
       },
       "document_id": "ASP_KLN_TC",
       "parser_location": {
-        "row_index": 34,
+        "row_index": 33,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 新蒲崗採頤自提點852J3038新蒲崗采頤花園購物商場751鋪地下 ^852J3038^取件 星期一至六:11:00-21:00 星期日:11:00-19:00 公眾假期: 休息"
       }
     },
@@ -12812,7 +12812,7 @@
       },
       "document_id": "ASP_KLN_TC",
       "parser_location": {
-        "row_index": 35,
+        "row_index": 34,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 油麻地悟空開門自提點852BB3006 油麻地新填地街172-176號永常大樓地下C號 ^852BB3006^ 取件 星期一至日: 12:00-21:00 星期二、公眾假期: 休息"
       }
     },
@@ -12849,7 +12849,7 @@
       },
       "document_id": "ASP_KLN_TC",
       "parser_location": {
-        "row_index": 36,
+        "row_index": 35,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 油塘驛家自取點852CA3006 九龍觀塘茶寮坳順安道9號順天邨天瑤樓地下13A號 ^852CA3006^ 取件 星期一至六: 10:00-21:00(13:30- 14:00午休) 星期日: 10:00-18:00 公眾假期: 休息"
       }
     },
@@ -12880,7 +12880,7 @@
       },
       "document_id": "ASP_KLN_TC",
       "parser_location": {
-        "row_index": 37,
+        "row_index": 36,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 鑽石山 裕豐參茸中西藥 行 852J3005九龍斧山道185號宏景花園停車場1樓E鋪^852J3005^取件09:00-21:30"
       }
     },
@@ -15263,19 +15263,6 @@
       "parser_location": {
         "row_index": 28,
         "raw_row": "快件限制 土瓜灣長旺辦館852KA3001馬頭圍村玫瑰樓地下111號鋪^852KA3001^取件 星期一至五: 10:00-20:00 星期六、星期日、公眾假期: 休息"
-      }
-    },
-    {
-      "code": "852BB3004",
-      "name": "旺角業誠藥行",
-      "address": "九龍旺角廣東道991號",
-      "district": null,
-      "sub_district": "旺角",
-      "business_hours": "星期一至六: 12:00-20:00 星期日、公眾假期: 休息",
-      "document_id": "ASP_KLN_TC",
-      "parser_location": {
-        "row_index": 31,
-        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 旺角業誠藥行852BB3004九龍旺角廣東道991號^852BB3004^取件 星期一至六: 12:00-20:00 星期日、公眾假期: 休息"
       }
     }
   ],

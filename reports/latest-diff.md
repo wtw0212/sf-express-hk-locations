@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-04 08:13 (HKT UTC+8)`
+> **Last Updated**: `2026-12-05 14:36 (HKT UTC+8)`
 
 ---
 
@@ -15,8 +15,8 @@
 | **Partners** | 450 |
 | **Added** | 0 |
 | **Removed** | 0 |
-| **Updated** | 0 |
-| **Unchanged** | 1625 |
+| **Updated** | 1 |
+| **Unchanged** | 1624 |
 
 ---
 
@@ -45,7 +45,7 @@
 | Partner PDF Parser Completed | 8/8 |
 | Partner PDF Semantic Success | 5/8 |
 | Partner PDF Quality Failures | 3 |
-| Valid Partner PDF Records | 418 |
+| Valid Partner PDF Records | 417 |
 | Quarantined PDF Records | 11 |
 | PDF Quarantine Ratio | 2.6% |
 | SSR records | 190 |
@@ -63,7 +63,7 @@
 | :--- | :--- |
 | **Pipeline Blocking Errors** | 0 |
 | **Pipeline Execution Warnings** | 5 |
-| **Record Quality Warnings** | 245 |
+| **Record Quality Warnings** | 246 |
 | **Record Quality Info Flags** | 60 |
 | **Record Quality Errors** | 0 |
 
@@ -77,7 +77,7 @@
 | ENGLISH_FIELD_CONTAINS_CJK | 87 |
 | ADMIN_DISTRICT_ALIAS_APPLIED | 42 |
 | SOURCE_TC_EN_UNIT_CONFLICT | 38 |
-| SOURCE_TC_EN_BUSINESS_HOURS_CONFLICT | 19 |
+| SOURCE_TC_EN_BUSINESS_HOURS_CONFLICT | 20 |
 | DUPLICATE_ADDRESS_SUFFIX | 10 |
 | MISSING_ENGLISH_RECORD | 6 |
 | SOURCE_FORMATTING_ARTIFACT | 4 |
@@ -88,7 +88,7 @@
 
 ## Pipeline Execution Warnings (5)
 
-- ⚠️ Partner PDF overall quarantine ratio 2.6% exceeds warning threshold 1% (11/429 quarantined)
+- ⚠️ Partner PDF overall quarantine ratio 2.6% exceeds warning threshold 1% (11/428 quarantined)
 - ⚠️ Partner PDF 'OK_KLN_TC' quarantine ratio 6.7% exceeds warning threshold 1%
 - ⚠️ Partner PDF 'ASP_HK_TC' quarantine ratio 4.5% exceeds warning threshold 1%
 - ⚠️ Partner PDF 'ASP_NT_TC' quarantine ratio 4.8% exceeds warning threshold 1%
@@ -108,6 +108,8 @@
 
 ---
 
-## Updated Locations (0)
+## Updated Locations (1)
 
-*(No updated locations)*
+- `852UAL` 屯門美樂花園商場順豐站
+  - business_hours: `"周一至周五,11:00-21:00;周日及公眾假期,12:00-20:00;周六,12:00-20:00"` -> `"周一至周五,12:00-21:00;周日及公眾假期,12:00-20:00;周六,12:00-20:00"`
+  - quality_flags: +SOURCE_TC_EN_BUSINESS_HOURS_CONFLICT

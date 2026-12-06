@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-05 14:36 (HKT UTC+8)`
+> **Last Updated**: `2026-12-06 14:23 (HKT UTC+8)`
 
 ---
 
@@ -9,14 +9,14 @@
 | Metric | Count |
 | :--- | :--- |
 | **Previous total** | 1625 |
-| **Current total** | 1625 |
+| **Current total** | 1626 |
 | **Stores** | 139 |
-| **Lockers** | 1036 |
+| **Lockers** | 1037 |
 | **Partners** | 450 |
-| **Added** | 0 |
+| **Added** | 1 |
 | **Removed** | 0 |
-| **Updated** | 1 |
-| **Unchanged** | 1624 |
+| **Updated** | 0 |
+| **Unchanged** | 1625 |
 
 ---
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1625 | 1625 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| total | 1625 | 1626 | +1 | +0.06% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| lockers | 1036 | 1036 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| lockers | 1036 | 1037 | +1 | +0.1% | previous_locations_feed | ✅ PASS |
 | partners | 450 | 450 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1621 | 1621 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1619 | 1619 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| tcCodes | 1621 | 1622 | +1 | +0.06% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1619 | 1620 | +1 | +0.06% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -39,8 +39,8 @@
 | :--- | :--- |
 | TC API areas | 112/112 succeeded |
 | EN API areas | 112/112 succeeded |
-| TC unique codes | 1621 |
-| EN unique codes | 1619 |
+| TC unique codes | 1622 |
+| EN unique codes | 1620 |
 | Partner PDF HTTP Success | 8/8 |
 | Partner PDF Parser Completed | 8/8 |
 | Partner PDF Semantic Success | 5/8 |
@@ -50,9 +50,9 @@
 | PDF Quarantine Ratio | 2.6% |
 | SSR records | 190 |
 | Bilingual match rate | 99.9% |
-| District resolved | 1625 |
+| District resolved | 1626 |
 | District unresolved | 0 |
-| With English data | 1619 |
+| With English data | 1620 |
 | Missing English | 6 |
 
 ---
@@ -96,9 +96,9 @@
 
 ---
 
-## Added Locations (0)
+## Added Locations (1)
 
-*(No added locations)*
+- `H852UV23P` [順豐智能櫃] 自助櫃 天水圍麗湖居第5座 -- 天水圍麗湖居第5座地下(只供住戶使用)*
 
 ---
 
@@ -108,8 +108,6 @@
 
 ---
 
-## Updated Locations (1)
+## Updated Locations (0)
 
-- `852UAL` 屯門美樂花園商場順豐站
-  - business_hours: `"周一至周五,11:00-21:00;周日及公眾假期,12:00-20:00;周六,12:00-20:00"` -> `"周一至周五,12:00-21:00;周日及公眾假期,12:00-20:00;周六,12:00-20:00"`
-  - quality_flags: +SOURCE_TC_EN_BUSINESS_HOURS_CONFLICT
+*(No updated locations)*

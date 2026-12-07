@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-06 14:23 (HKT UTC+8)`
+> **Last Updated**: `2026-12-07 14:52 (HKT UTC+8)`
 
 ---
 
@@ -8,15 +8,15 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Previous total** | 1625 |
+| **Previous total** | 1626 |
 | **Current total** | 1626 |
 | **Stores** | 139 |
 | **Lockers** | 1037 |
 | **Partners** | 450 |
-| **Added** | 1 |
+| **Added** | 0 |
 | **Removed** | 0 |
 | **Updated** | 0 |
-| **Unchanged** | 1625 |
+| **Unchanged** | 1626 |
 
 ---
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1625 | 1626 | +1 | +0.06% | previous_locations_feed | ✅ PASS |
+| total | 1626 | 1626 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| lockers | 1036 | 1037 | +1 | +0.1% | previous_locations_feed | ✅ PASS |
+| lockers | 1037 | 1037 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | partners | 450 | 450 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1621 | 1622 | +1 | +0.06% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1619 | 1620 | +1 | +0.06% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| tcCodes | 1622 | 1622 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1620 | 1620 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -96,9 +96,9 @@
 
 ---
 
-## Added Locations (1)
+## Added Locations (0)
 
-- `H852UV23P` [順豐智能櫃] 自助櫃 天水圍麗湖居第5座 -- 天水圍麗湖居第5座地下(只供住戶使用)*
+*(No added locations)*
 
 ---
 

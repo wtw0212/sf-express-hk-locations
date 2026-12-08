@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-07 14:52 (HKT UTC+8)`
+> **Last Updated**: `2026-12-08 18:12 (HKT UTC+8)`
 
 ---
 
@@ -9,14 +9,14 @@
 | Metric | Count |
 | :--- | :--- |
 | **Previous total** | 1626 |
-| **Current total** | 1626 |
+| **Current total** | 1624 |
 | **Stores** | 139 |
-| **Lockers** | 1037 |
+| **Lockers** | 1035 |
 | **Partners** | 450 |
 | **Added** | 0 |
-| **Removed** | 0 |
+| **Removed** | 2 |
 | **Updated** | 0 |
-| **Unchanged** | 1626 |
+| **Unchanged** | 1624 |
 
 ---
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1626 | 1626 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| total | 1626 | 1624 | -2 | -0.12% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| lockers | 1037 | 1037 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| lockers | 1037 | 1035 | -2 | -0.19% | previous_locations_feed | ✅ PASS |
 | partners | 450 | 450 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1622 | 1622 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1620 | 1620 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| tcCodes | 1622 | 1620 | -2 | -0.12% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1620 | 1618 | -2 | -0.12% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -39,8 +39,8 @@
 | :--- | :--- |
 | TC API areas | 112/112 succeeded |
 | EN API areas | 112/112 succeeded |
-| TC unique codes | 1622 |
-| EN unique codes | 1620 |
+| TC unique codes | 1620 |
+| EN unique codes | 1618 |
 | Partner PDF HTTP Success | 8/8 |
 | Partner PDF Parser Completed | 8/8 |
 | Partner PDF Semantic Success | 5/8 |
@@ -50,9 +50,9 @@
 | PDF Quarantine Ratio | 2.6% |
 | SSR records | 190 |
 | Bilingual match rate | 99.9% |
-| District resolved | 1626 |
+| District resolved | 1624 |
 | District unresolved | 0 |
-| With English data | 1620 |
+| With English data | 1618 |
 | Missing English | 6 |
 
 ---
@@ -102,9 +102,10 @@
 
 ---
 
-## Removed Locations (0)
+## Removed Locations (2)
 
-*(No removed locations)*
+- `H852LA07P` [順豐智能櫃] 自助櫃 葵涌石蔭商場地下 -- 葵涌石蔭商場G/F(近寧峰苑出入口)*
+- `H852PA05P` [順豐智能櫃] 自助櫃 北角健康村二期 -- 北角健康村二期下層地下電梯大堂酒樓對面*
 
 ---
 

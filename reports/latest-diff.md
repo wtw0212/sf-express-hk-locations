@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-08 18:12 (HKT UTC+8)`
+> **Last Updated**: `2026-12-09 18:13 (HKT UTC+8)`
 
 ---
 
@@ -8,15 +8,15 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Previous total** | 1626 |
-| **Current total** | 1624 |
+| **Previous total** | 1624 |
+| **Current total** | 1623 |
 | **Stores** | 139 |
 | **Lockers** | 1035 |
-| **Partners** | 450 |
+| **Partners** | 449 |
 | **Added** | 0 |
-| **Removed** | 2 |
-| **Updated** | 0 |
-| **Unchanged** | 1624 |
+| **Removed** | 1 |
+| **Updated** | 2 |
+| **Unchanged** | 1621 |
 
 ---
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1626 | 1624 | -2 | -0.12% | previous_locations_feed | ✅ PASS |
+| total | 1624 | 1623 | -1 | -0.06% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| lockers | 1037 | 1035 | -2 | -0.19% | previous_locations_feed | ✅ PASS |
-| partners | 450 | 450 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1622 | 1620 | -2 | -0.12% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1620 | 1618 | -2 | -0.12% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| lockers | 1035 | 1035 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| partners | 450 | 449 | -1 | -0.22% | previous_locations_feed | ✅ PASS |
+| tcCodes | 1620 | 1619 | -1 | -0.06% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1618 | 1617 | -1 | -0.06% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -39,8 +39,8 @@
 | :--- | :--- |
 | TC API areas | 112/112 succeeded |
 | EN API areas | 112/112 succeeded |
-| TC unique codes | 1620 |
-| EN unique codes | 1618 |
+| TC unique codes | 1619 |
+| EN unique codes | 1617 |
 | Partner PDF HTTP Success | 8/8 |
 | Partner PDF Parser Completed | 8/8 |
 | Partner PDF Semantic Success | 5/8 |
@@ -50,9 +50,9 @@
 | PDF Quarantine Ratio | 2.6% |
 | SSR records | 190 |
 | Bilingual match rate | 99.9% |
-| District resolved | 1624 |
+| District resolved | 1623 |
 | District unresolved | 0 |
-| With English data | 1618 |
+| With English data | 1617 |
 | Missing English | 6 |
 
 ---
@@ -63,7 +63,7 @@
 | :--- | :--- |
 | **Pipeline Blocking Errors** | 0 |
 | **Pipeline Execution Warnings** | 5 |
-| **Record Quality Warnings** | 246 |
+| **Record Quality Warnings** | 245 |
 | **Record Quality Info Flags** | 60 |
 | **Record Quality Errors** | 0 |
 
@@ -74,7 +74,7 @@
 | Flag Type | Count |
 | :--- | :--- |
 | SOURCE_TC_EN_STREET_NUMBER_CONFLICT | 93 |
-| ENGLISH_FIELD_CONTAINS_CJK | 87 |
+| ENGLISH_FIELD_CONTAINS_CJK | 86 |
 | ADMIN_DISTRICT_ALIAS_APPLIED | 42 |
 | SOURCE_TC_EN_UNIT_CONFLICT | 38 |
 | SOURCE_TC_EN_BUSINESS_HOURS_CONFLICT | 20 |
@@ -102,13 +102,17 @@
 
 ---
 
-## Removed Locations (2)
+## Removed Locations (1)
 
-- `H852LA07P` [順豐智能櫃] 自助櫃 葵涌石蔭商場地下 -- 葵涌石蔭商場G/F(近寧峰苑出入口)*
-- `H852PA05P` [順豐智能櫃] 自助櫃 北角健康村二期 -- 北角健康村二期下層地下電梯大堂酒樓對面*
+- `852TA3003` [順豐合作點] 合作店 揚壹物流統一中心 -- 金鐘道95號統一中心2樓2041鋪 揚壹物流統一中心 (15:00-16:00午休)*
 
 ---
 
-## Updated Locations (0)
+## Updated Locations (2)
 
-*(No updated locations)*
+- `852AB2002` 便利店 富亨商場地下16號鋪OK
+  - business_hours: `"00:00-00:00 周六:00:00-00:00 周日:00:00-00:00 節假日:00:00-00:00"` -> `"07:00-23:00 周六:07:00-23:00 周日:07:00-23:00 節假日:07:00-23:00"`
+  - business_hours_en: `"00:00-00:00"` -> `"07:00-23:00"`
+- `852TA2008` 便利店 金鐘廊OK便利店
+  - business_hours: `"07:00-21:00 周六:08:00-21:00 周日:08:00-00:00"` -> `"07:00-20:00 周六:07:00-20:00 周日:08:00-18:00 節假日:08:00-18:00"`
+  - business_hours_en: `"07:00-21:00"` -> `"07:00-20:00"`

@@ -1,82 +1,82 @@
 {
-  "source_retrieved_at": "2026-12-08 18:12 (HKT UTC+8)",
-  "generated_at": "2026-12-08 18:12 (HKT UTC+8)",
+  "source_retrieved_at": "2026-12-09 18:13 (HKT UTC+8)",
+  "generated_at": "2026-12-09 18:13 (HKT UTC+8)",
   "documents": {
     "OK_HK_TC": {
       "source_key": "OK_HK_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_HK_TC_810b70d735.pdf",
-      "document_retrieved_at": "2026-12-08T10:13:01.127Z",
+      "document_retrieved_at": "2026-12-09T10:14:01.140Z",
       "document_binary_sha256": "1fd5e9e291ab86b173d0c981f1d7d6a28d1afcecc8c8676f3caa14111567e54c",
       "extracted_text_sha256": "3298ce8ed680bd038dbae2bdd1dbfd462a8cb07247a2e4ebc0b84511f8b6e811"
     },
     "OK_KLN_TC": {
       "source_key": "OK_KLN_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_KLN_TC_fb9d070cdb.pdf",
-      "document_retrieved_at": "2026-12-08T10:13:01.870Z",
+      "document_retrieved_at": "2026-12-09T10:14:01.357Z",
       "document_binary_sha256": "a766e456c40e0736f7553bbcdccf69d1fe7af534ff65feadaa690b16ea7dcddb",
       "extracted_text_sha256": "9441a64fa0c82edc6bb2f6f41a38d55a790596a83822361d2ca21f2d362f663f"
     },
     "OK_NT_TC": {
       "source_key": "OK_NT_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_NT_TC_6df1516024.pdf",
-      "document_retrieved_at": "2026-12-08T10:13:02.111Z",
-      "document_binary_sha256": "c50052da2a64ce74d6eac3bceacb85ef0816637841df5b06b1db3b3c43280cc0",
-      "extracted_text_sha256": "eb95bd589e2f26e24f4306d35a0a8c2de07dadd2ed6c77cb7f9e92395a4eebcd"
+      "document_retrieved_at": "2026-12-09T10:14:03.473Z",
+      "document_binary_sha256": "da00d88f857ac928280e4affeb642ca3fece866c4138a689f9ded8ef1fd94938",
+      "extracted_text_sha256": "bf8288368d1cc33b7a512ac9af5ec3a73a35924a63dfe328f575ccbfb6e81133"
     },
     "OK_IL_TC": {
       "source_key": "OK_IL_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_IL_TC_78edfa0b85.pdf",
-      "document_retrieved_at": "2026-12-08T10:13:02.185Z",
+      "document_retrieved_at": "2026-12-09T10:14:03.561Z",
       "document_binary_sha256": "aa0139ed2295e719d1bb929cd193cd96a796352cbcc001e61f5845288d8bf6f6",
       "extracted_text_sha256": "f533a531a655c22a52b0d3b0bde1bde28773ec0b0dcdb9c9c4bb84566e8d4789"
     },
     "ASP_HK_TC": {
       "source_key": "ASP_HK_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_HK_TC_974ad5c1ba.pdf",
-      "document_retrieved_at": "2026-12-08T10:13:02.299Z",
+      "document_retrieved_at": "2026-12-09T10:14:03.725Z",
       "document_binary_sha256": "007ab2d42872f83c1e62c21549a69f6cb833879009a2cf652ff02f616c865c7a",
       "extracted_text_sha256": "1fe921121d12336f265dc9bd39ee065c97a241b72adba2136de897b144b444b6"
     },
     "ASP_KLN_TC": {
       "source_key": "ASP_KLN_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_KLN_TC_8c8e57432f.pdf",
-      "document_retrieved_at": "2026-12-08T10:13:02.431Z",
+      "document_retrieved_at": "2026-12-09T10:14:03.897Z",
       "document_binary_sha256": "f5da0cec46d3e7722dc610a5604afe190a993024d3cdfced302e56cfc346cf50",
       "extracted_text_sha256": "067bdb5c2c95b125833f888e38a8a203805fa60fd7141a4ad2e2e0857bafd0d6"
     },
     "ASP_NT_TC": {
       "source_key": "ASP_NT_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_NT_TC_307f591507.pdf",
-      "document_retrieved_at": "2026-12-08T10:13:02.581Z",
+      "document_retrieved_at": "2026-12-09T10:14:04.113Z",
       "document_binary_sha256": "8bae30d2a8612d917f2a3aee925d84749f6f5682f361afe1b6dd4f8bd59211ea",
       "extracted_text_sha256": "4aa97c7aacccd1c076a538bbc29d1f3f28d8be553724a02cb4d307bab0c1be35"
     },
     "ASP_ISLANDS_TC": {
       "source_key": "ASP_ISLANDS_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_Islands_TC_aa3d66b729.pdf",
-      "document_retrieved_at": "2026-12-08T10:13:02.699Z",
+      "document_retrieved_at": "2026-12-09T10:14:04.216Z",
       "document_binary_sha256": "4c7efbac82092a3631acdf241b98fee6ab00308f55fe9570c443f25ddbbf4703",
       "extracted_text_sha256": "d5cdd55ac26073d4b1f3e73f89f3de52aa3421c3f6f9b8b58098cd8a1de63a1e"
     }
   },
   "summary": {
     "parsed_pdf_record_count": 417,
-    "api_pdf_conflict_count": 409,
-    "api_pdf_difference_count": 409,
+    "api_pdf_conflict_count": 408,
+    "api_pdf_difference_count": 408,
     "reviewed_pdf_drift_count": 0,
     "entry_classification_counts": {
-      "semantic_conflict": 409,
+      "semantic_conflict": 408,
       "name_specificity_difference": 0,
       "formatting_difference": 0,
       "equivalent_difference": 0
     },
     "field_classification_counts": {
-      "semantic_conflict": 889,
+      "semantic_conflict": 886,
       "name_specificity_difference": 205,
       "formatting_difference": 1,
       "equivalent_difference": 127
     },
-    "new_pdf_only_candidate_count": 6,
+    "new_pdf_only_candidate_count": 7,
     "missing_reviewed_record_count": 0,
     "quarantined_record_count": 11
   },
@@ -500,7 +500,7 @@
       "pdf_name": "OK便利店 (金鐘)",
       "api_address": "金鐘道93號金鐘廊1樓LabConceptF01-02號鋪OK #549*",
       "pdf_address": "香港金鐘道93號金鐘廊1樓LabConceptF01-02號舖",
-      "api_business_hours": "07:00-21:00 周六:08:00-21:00 周日:08:00-00:00",
+      "api_business_hours": "07:00-20:00 周六:07:00-20:00 周日:08:00-18:00 節假日:08:00-18:00",
       "pdf_business_hours": "07:00-21:00",
       "differing_fields": [
         "name",
@@ -520,7 +520,7 @@
           "classification": "semantic_conflict"
         },
         "business_hours": {
-          "canonical": "07:00-21:00 周六:08:00-21:00 周日:08:00-00:00",
+          "canonical": "07:00-20:00 周六:07:00-20:00 周日:08:00-18:00 節假日:08:00-18:00",
           "pdf": "07:00-21:00",
           "classification": "semantic_conflict"
         }
@@ -6285,8 +6285,8 @@
       "pdf_name": "OK便利店 (大埔)",
       "api_address": "新界大埔頌雅路6號富亨商場地下16號鋪 OK #744 ",
       "pdf_address": "新界大埔頌雅路6號富亨商場地下16號舖",
-      "api_business_hours": "00:00-00:00 周六:00:00-00:00 周日:00:00-00:00 節假日:00:00-00:00",
-      "pdf_business_hours": "24小時",
+      "api_business_hours": "07:00-23:00 周六:07:00-23:00 周日:07:00-23:00 節假日:07:00-23:00",
+      "pdf_business_hours": "07:00-23:00",
       "differing_fields": [
         "name",
         "address",
@@ -6305,15 +6305,15 @@
           "classification": "semantic_conflict"
         },
         "business_hours": {
-          "canonical": "00:00-00:00 周六:00:00-00:00 周日:00:00-00:00 節假日:00:00-00:00",
-          "pdf": "24小時",
+          "canonical": "07:00-23:00 周六:07:00-23:00 周日:07:00-23:00 節假日:07:00-23:00",
+          "pdf": "07:00-23:00",
           "classification": "semantic_conflict"
         }
       },
       "document_id": "OK_NT_TC",
       "parser_location": {
         "row_index": 13,
-        "raw_row": "大埔852AB2002新界大埔頌雅路6號富亨商場地下16號舖^852AB2002^24小時"
+        "raw_row": "大埔852AB2002新界大埔頌雅路6號富亨商場地下16號舖^852AB2002^07:00-23:00"
       }
     },
     {
@@ -11251,43 +11251,6 @@
       }
     },
     {
-      "code": "852TA3003",
-      "api_name": "合作店 揚壹物流統一中心",
-      "pdf_name": "金鐘揚壹物流統一中心",
-      "api_address": "金鐘道95號統一中心2樓2041鋪 揚壹物流統一中心 (15:00-16:00午休)*",
-      "pdf_address": "金鐘金鐘道95號統一中心2樓2041舖",
-      "api_business_hours": "12:00-21:00 周六:12:00-21:00 周日:11:00-15:00 節假日:11:00-15:00",
-      "pdf_business_hours": "星期一至六:12:00-21:00(午休15:00- 16:00) 星期日及公眾假期: 11:00-15:00",
-      "differing_fields": [
-        "name",
-        "address",
-        "business_hours"
-      ],
-      "classification": "semantic_conflict",
-      "comparison": {
-        "name": {
-          "canonical": "合作店 揚壹物流統一中心",
-          "pdf": "金鐘揚壹物流統一中心",
-          "classification": "semantic_conflict"
-        },
-        "address": {
-          "canonical": "金鐘道95號統一中心2樓2041鋪 揚壹物流統一中心 (15:00-16:00午休)*",
-          "pdf": "金鐘金鐘道95號統一中心2樓2041舖",
-          "classification": "semantic_conflict"
-        },
-        "business_hours": {
-          "canonical": "12:00-21:00 周六:12:00-21:00 周日:11:00-15:00 節假日:11:00-15:00",
-          "pdf": "星期一至六:12:00-21:00(午休15:00- 16:00) 星期日及公眾假期: 11:00-15:00",
-          "classification": "semantic_conflict"
-        }
-      },
-      "document_id": "ASP_HK_TC",
-      "parser_location": {
-        "row_index": 10,
-        "raw_row": "快件限制 金鐘 揚壹物流統一中 心 852TA3003金鐘金鐘道95號統一中心2樓2041舖^852TA3003^取件 星期一至六:12:00-21:00(午休15:00- 16:00) 星期日及公眾假期: 11:00-15:00"
-      }
-    },
-    {
       "code": "852MD3001",
       "api_name": "合作店 上環寶寶",
       "pdf_name": "上環寶寶",
@@ -15211,6 +15174,19 @@
       "parser_location": {
         "row_index": 29,
         "raw_row": "粉嶺852A2014粉嶺暉明邨昇暉樓地下1號舖^852A2014^24小時"
+      }
+    },
+    {
+      "code": "852TA3003",
+      "name": "金鐘揚壹物流統一中心",
+      "address": "金鐘金鐘道95號統一中心2樓2041舖",
+      "district": null,
+      "sub_district": "金鐘",
+      "business_hours": "星期一至六:12:00-21:00(午休15:00- 16:00) 星期日及公眾假期: 11:00-15:00",
+      "document_id": "ASP_HK_TC",
+      "parser_location": {
+        "row_index": 10,
+        "raw_row": "快件限制 金鐘 揚壹物流統一中 心 852TA3003金鐘金鐘道95號統一中心2樓2041舖^852TA3003^取件 星期一至六:12:00-21:00(午休15:00- 16:00) 星期日及公眾假期: 11:00-15:00"
       }
     },
     {

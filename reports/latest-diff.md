@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-09 18:13 (HKT UTC+8)`
+> **Last Updated**: `2026-12-10 21:33 (HKT UTC+8)`
 
 ---
 
@@ -8,15 +8,15 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Previous total** | 1624 |
+| **Previous total** | 1623 |
 | **Current total** | 1623 |
 | **Stores** | 139 |
 | **Lockers** | 1035 |
 | **Partners** | 449 |
 | **Added** | 0 |
-| **Removed** | 1 |
-| **Updated** | 2 |
-| **Unchanged** | 1621 |
+| **Removed** | 0 |
+| **Updated** | 0 |
+| **Unchanged** | 1623 |
 
 ---
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1624 | 1623 | -1 | -0.06% | previous_locations_feed | ✅ PASS |
+| total | 1623 | 1623 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | lockers | 1035 | 1035 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| partners | 450 | 449 | -1 | -0.22% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1620 | 1619 | -1 | -0.06% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1618 | 1617 | -1 | -0.06% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| partners | 449 | 449 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| tcCodes | 1619 | 1619 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1617 | 1617 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -102,17 +102,12 @@
 
 ---
 
-## Removed Locations (1)
+## Removed Locations (0)
 
-- `852TA3003` [順豐合作點] 合作店 揚壹物流統一中心 -- 金鐘道95號統一中心2樓2041鋪 揚壹物流統一中心 (15:00-16:00午休)*
+*(No removed locations)*
 
 ---
 
-## Updated Locations (2)
+## Updated Locations (0)
 
-- `852AB2002` 便利店 富亨商場地下16號鋪OK
-  - business_hours: `"00:00-00:00 周六:00:00-00:00 周日:00:00-00:00 節假日:00:00-00:00"` -> `"07:00-23:00 周六:07:00-23:00 周日:07:00-23:00 節假日:07:00-23:00"`
-  - business_hours_en: `"00:00-00:00"` -> `"07:00-23:00"`
-- `852TA2008` 便利店 金鐘廊OK便利店
-  - business_hours: `"07:00-21:00 周六:08:00-21:00 周日:08:00-00:00"` -> `"07:00-20:00 周六:07:00-20:00 周日:08:00-18:00 節假日:08:00-18:00"`
-  - business_hours_en: `"07:00-21:00"` -> `"07:00-20:00"`
+*(No updated locations)*

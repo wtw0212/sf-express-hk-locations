@@ -1,20 +1,20 @@
 {
   "schema_version": 3,
-  "source_retrieved_at": "2026-12-10 21:33 (HKT UTC+8)",
-  "generated_at": "2026-12-10 21:33 (HKT UTC+8)",
-  "retrieved_at": "2026-12-10 21:33 (HKT UTC+8)",
+  "source_retrieved_at": "2026-12-11 22:04 (HKT UTC+8)",
+  "generated_at": "2026-12-11 22:04 (HKT UTC+8)",
+  "retrieved_at": "2026-12-11 22:04 (HKT UTC+8)",
   "counts": {
-    "total": 1623,
+    "total": 1621,
     "stores": 139,
-    "lockers": 1035,
+    "lockers": 1033,
     "partners": 449
   },
   "count_deltas": {
     "total": {
       "previous": 1623,
-      "current": 1623,
-      "delta": 0,
-      "delta_pct": 0,
+      "current": 1621,
+      "delta": -2,
+      "delta_pct": -0.12,
       "baseline_available": true,
       "baseline_source": "previous_locations_feed",
       "gate_result": "pass"
@@ -30,9 +30,9 @@
     },
     "lockers": {
       "previous": 1035,
-      "current": 1035,
-      "delta": 0,
-      "delta_pct": 0,
+      "current": 1033,
+      "delta": -2,
+      "delta_pct": -0.19,
       "baseline_available": true,
       "baseline_source": "previous_locations_feed",
       "gate_result": "pass"
@@ -48,18 +48,18 @@
     },
     "tcCodes": {
       "previous": 1619,
-      "current": 1619,
-      "delta": 0,
-      "delta_pct": 0,
+      "current": 1617,
+      "delta": -2,
+      "delta_pct": -0.12,
       "baseline_available": true,
       "baseline_source": "previous_metadata.coverage.tc_record_count",
       "gate_result": "pass"
     },
     "enCodes": {
       "previous": 1617,
-      "current": 1617,
-      "delta": 0,
-      "delta_pct": 0,
+      "current": 1615,
+      "delta": -2,
+      "delta_pct": -0.12,
       "baseline_available": true,
       "baseline_source": "previous_metadata.coverage.en_record_count",
       "gate_result": "pass"
@@ -244,17 +244,17 @@
       "pdf_partner"
     ],
     "counts": {
-      "api_canonical_count": 1619,
+      "api_canonical_count": 1617,
       "ssr_only_count": 2,
       "reviewed_pdf_supplement_count": 2,
       "unreviewed_pdf_candidate_count": 7
     }
   },
   "coverage": {
-    "tc_record_count": 1619,
-    "en_record_count": 1617,
-    "bilingual_match_rate": 0.9987646695491044,
-    "district_resolved_count": 1623,
+    "tc_record_count": 1617,
+    "en_record_count": 1615,
+    "bilingual_match_rate": 0.9987631416202845,
+    "district_resolved_count": 1621,
     "district_unresolved_count": 0
   },
   "quality": {
@@ -280,16 +280,16 @@
   },
   "source_integrity": {
     "api_tc": {
-      "raw_snapshot_sha256": "968de9dc2f402ae89227cc9157fd0989609cb1974a401a1d84abdf22e28e2f3d",
-      "semantic_sha256": "b4542605000eb763340608abdb6ce80d094d9aadd1172866f577549713920ccb",
-      "record_count": 1619,
+      "raw_snapshot_sha256": "93277a9090f32523766e2af9a66ade4044c087f0841dc263581c17fa9a12d063",
+      "semantic_sha256": "05759b0b25310b6662c70650cac8d4ee114bd7e7d1417f19a1d658cf4810df7b",
+      "record_count": 1617,
       "duplicate_codes": [],
       "record_hashes_ref": "/sources/api_tc/record_hashes"
     },
     "api_en": {
-      "raw_snapshot_sha256": "3242cbaed34a92b644691835386dc28435d997c3541a9117370a6c73febc3107",
-      "semantic_sha256": "b64f359db20e5dac298f9f3ec99998cb29599db53163922cfb102e19f63de0fc",
-      "record_count": 1617,
+      "raw_snapshot_sha256": "ba2960e615217658641f74358ca74f1434168956686943e64db56b7e81f0e528",
+      "semantic_sha256": "052f995c54d230e5eaad62939054c5dbdc4a8f7fef2a7506e60f31819362ca7a",
+      "record_count": 1615,
       "duplicate_codes": [],
       "record_hashes_ref": "/sources/api_en/record_hashes"
     },
@@ -780,12 +780,12 @@
       "duplicate_codes": []
     },
     "canonical": {
-      "semantic_sha256": "800bda7281344ef3328ac243e2c21c8933cfd379b04c4cdc25981d50d86d1b56",
-      "record_count": 1623,
+      "semantic_sha256": "ae0011c00dfd957cdb4e72f6280315560bea3bbe63465b0091300d51d8ce344d",
+      "record_count": 1621,
       "duplicate_codes": []
     },
     "partner_pdf": {
-      "semantic_sha256": "2d14a7af78aac38b749e5c4149bb7eba92af175931084546f91c815029099bad",
+      "semantic_sha256": "bbe35c06a1e112c53960cc2049ba1912a5cdc70bd8c6a9e61d6a38fc6320e068",
       "document_count": 8
     }
   }

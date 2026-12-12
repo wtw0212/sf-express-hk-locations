@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "source_retrieved_at": "2026-12-11 22:04 (HKT UTC+8)",
-  "generated_at": "2026-12-11 22:04 (HKT UTC+8)",
-  "retrieved_at": "2026-12-11 22:04 (HKT UTC+8)",
+  "source_retrieved_at": "2026-12-12 22:00 (HKT UTC+8)",
+  "generated_at": "2026-12-12 22:00 (HKT UTC+8)",
+  "retrieved_at": "2026-12-12 22:00 (HKT UTC+8)",
   "counts": {
     "total": 1621,
     "stores": 139,
@@ -11,10 +11,10 @@
   },
   "count_deltas": {
     "total": {
-      "previous": 1623,
+      "previous": 1621,
       "current": 1621,
-      "delta": -2,
-      "delta_pct": -0.12,
+      "delta": 0,
+      "delta_pct": 0,
       "baseline_available": true,
       "baseline_source": "previous_locations_feed",
       "gate_result": "pass"
@@ -29,10 +29,10 @@
       "gate_result": "pass"
     },
     "lockers": {
-      "previous": 1035,
+      "previous": 1033,
       "current": 1033,
-      "delta": -2,
-      "delta_pct": -0.19,
+      "delta": 0,
+      "delta_pct": 0,
       "baseline_available": true,
       "baseline_source": "previous_locations_feed",
       "gate_result": "pass"
@@ -47,19 +47,19 @@
       "gate_result": "pass"
     },
     "tcCodes": {
-      "previous": 1619,
+      "previous": 1617,
       "current": 1617,
-      "delta": -2,
-      "delta_pct": -0.12,
+      "delta": 0,
+      "delta_pct": 0,
       "baseline_available": true,
       "baseline_source": "previous_metadata.coverage.tc_record_count",
       "gate_result": "pass"
     },
     "enCodes": {
-      "previous": 1617,
+      "previous": 1615,
       "current": 1615,
-      "delta": -2,
-      "delta_pct": -0.12,
+      "delta": 0,
+      "delta_pct": 0,
       "baseline_available": true,
       "baseline_source": "previous_metadata.coverage.en_record_count",
       "gate_result": "pass"
@@ -280,14 +280,14 @@
   },
   "source_integrity": {
     "api_tc": {
-      "raw_snapshot_sha256": "93277a9090f32523766e2af9a66ade4044c087f0841dc263581c17fa9a12d063",
+      "raw_snapshot_sha256": "c6663cb6dda6cd56d824958590c4322e4e4ca81a4da3783c73ca2fbb31ff06e4",
       "semantic_sha256": "05759b0b25310b6662c70650cac8d4ee114bd7e7d1417f19a1d658cf4810df7b",
       "record_count": 1617,
       "duplicate_codes": [],
       "record_hashes_ref": "/sources/api_tc/record_hashes"
     },
     "api_en": {
-      "raw_snapshot_sha256": "ba2960e615217658641f74358ca74f1434168956686943e64db56b7e81f0e528",
+      "raw_snapshot_sha256": "11d148effc275e72bacad9c49f6bef0a39f19f5e641534ce56220b68c7e3ad65",
       "semantic_sha256": "052f995c54d230e5eaad62939054c5dbdc4a8f7fef2a7506e60f31819362ca7a",
       "record_count": 1615,
       "duplicate_codes": [],

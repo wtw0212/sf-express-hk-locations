@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-11 22:04 (HKT UTC+8)`
+> **Last Updated**: `2026-12-12 22:00 (HKT UTC+8)`
 
 ---
 
@@ -8,13 +8,13 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Previous total** | 1623 |
+| **Previous total** | 1621 |
 | **Current total** | 1621 |
 | **Stores** | 139 |
 | **Lockers** | 1033 |
 | **Partners** | 449 |
 | **Added** | 0 |
-| **Removed** | 2 |
+| **Removed** | 0 |
 | **Updated** | 0 |
 | **Unchanged** | 1621 |
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1623 | 1621 | -2 | -0.12% | previous_locations_feed | ✅ PASS |
+| total | 1621 | 1621 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| lockers | 1035 | 1033 | -2 | -0.19% | previous_locations_feed | ✅ PASS |
+| lockers | 1033 | 1033 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | partners | 449 | 449 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1619 | 1617 | -2 | -0.12% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1617 | 1615 | -2 | -0.12% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| tcCodes | 1617 | 1617 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1615 | 1615 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -102,10 +102,9 @@
 
 ---
 
-## Removed Locations (2)
+## Removed Locations (0)
 
-- `H852A069P` [順豐智能櫃] 自助櫃 粉嶺綠悠軒商場2樓(一號櫃) -- 粉嶺綠悠軒商場2樓17H鋪一號櫃*
-- `H852A070P` [順豐智能櫃] 自助櫃 粉嶺綠悠軒商場2樓(二號櫃) -- 粉嶺綠悠軒商場2樓17H鋪二號櫃*
+*(No removed locations)*
 
 ---
 

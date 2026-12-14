@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-13 20:11 (HKT UTC+8)`
+> **Last Updated**: `2026-12-14 21:00 (HKT UTC+8)`
 
 ---
 
@@ -15,8 +15,8 @@
 | **Partners** | 449 |
 | **Added** | 0 |
 | **Removed** | 0 |
-| **Updated** | 2 |
-| **Unchanged** | 1619 |
+| **Updated** | 0 |
+| **Unchanged** | 1621 |
 
 ---
 
@@ -108,9 +108,6 @@
 
 ---
 
-## Updated Locations (2)
+## Updated Locations (0)
 
-- `H852LA05P` 自助櫃 葵涌石蔭商場LG2層(一號櫃)
-  - address: `"葵涌石蔭商場LG2層(近扶手電梯)一號櫃*"` -> `"葵涌石蔭商場LG2層(扶手電梯旁)一號櫃*"`
-- `H852LA39P` 自助櫃 葵涌石蔭商場LG2層(二號櫃)
-  - address: `"葵涌石蔭商場LG2層(近扶手電梯)二號櫃*"` -> `"葵涌石蔭商場LG2層(扶手電梯旁)二號櫃*"`
+*(No updated locations)*

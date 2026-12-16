@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-16 02:49 (HKT UTC+8)`
+> **Last Updated**: `2026-12-16 19:17 (HKT UTC+8)`
 
 ---
 
@@ -15,8 +15,8 @@
 | **Partners** | 449 |
 | **Added** | 0 |
 | **Removed** | 0 |
-| **Updated** | 0 |
-| **Unchanged** | 1621 |
+| **Updated** | 1 |
+| **Unchanged** | 1620 |
 
 ---
 
@@ -29,7 +29,7 @@
 | lockers | 1033 | 1033 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | partners | 449 | 449 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | tcCodes | 1617 | 1617 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1615 | 1615 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| enCodes | 1615 | 1616 | +1 | +0.06% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -40,7 +40,7 @@
 | TC API areas | 112/112 succeeded |
 | EN API areas | 112/112 succeeded |
 | TC unique codes | 1617 |
-| EN unique codes | 1615 |
+| EN unique codes | 1616 |
 | Partner PDF HTTP Success | 8/8 |
 | Partner PDF Parser Completed | 8/8 |
 | Partner PDF Semantic Success | 5/8 |
@@ -52,8 +52,8 @@
 | Bilingual match rate | 99.9% |
 | District resolved | 1621 |
 | District unresolved | 0 |
-| With English data | 1615 |
-| Missing English | 6 |
+| With English data | 1616 |
+| Missing English | 5 |
 
 ---
 
@@ -63,7 +63,7 @@
 | :--- | :--- |
 | **Pipeline Blocking Errors** | 0 |
 | **Pipeline Execution Warnings** | 5 |
-| **Record Quality Warnings** | 245 |
+| **Record Quality Warnings** | 244 |
 | **Record Quality Info Flags** | 60 |
 | **Record Quality Errors** | 0 |
 
@@ -79,7 +79,7 @@
 | SOURCE_TC_EN_UNIT_CONFLICT | 38 |
 | SOURCE_TC_EN_BUSINESS_HOURS_CONFLICT | 20 |
 | DUPLICATE_ADDRESS_SUFFIX | 10 |
-| MISSING_ENGLISH_RECORD | 6 |
+| MISSING_ENGLISH_RECORD | 5 |
 | SOURCE_FORMATTING_ARTIFACT | 4 |
 | MISSING_COORDINATES | 4 |
 | SUBDISTRICT_ADDRESS_CONFLICT | 2 |
@@ -108,6 +108,11 @@
 
 ---
 
-## Updated Locations (0)
+## Updated Locations (1)
 
-*(No updated locations)*
+- `H852A066P` 自助櫃 粉嶺聯昌街(365 Laundry)
+  - name_en: `null` -> `"SF Locker Luen Cheong Street, Fanling(365 Laundry)"`
+  - sub_district_en: `null` -> `"Fanling"`
+  - address_en: `null` -> `"365  Laundry, G/F, 31 Luen Cheong Street, Fanling*"`
+  - business_hours_en: `null` -> `"null-null"`
+  - quality_flags: -MISSING_ENGLISH_RECORD

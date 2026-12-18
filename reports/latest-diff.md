@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-17 12:59 (HKT UTC+8)`
+> **Last Updated**: `2026-12-18 12:26 (HKT UTC+8)`
 
 ---
 
@@ -8,15 +8,15 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Previous total** | 1621 |
+| **Previous total** | 1623 |
 | **Current total** | 1623 |
 | **Stores** | 139 |
 | **Lockers** | 1035 |
 | **Partners** | 449 |
-| **Added** | 3 |
-| **Removed** | 1 |
-| **Updated** | 1 |
-| **Unchanged** | 1619 |
+| **Added** | 0 |
+| **Removed** | 0 |
+| **Updated** | 0 |
+| **Unchanged** | 1623 |
 
 ---
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1621 | 1623 | +2 | +0.12% | previous_locations_feed | ✅ PASS |
+| total | 1623 | 1623 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| lockers | 1033 | 1035 | +2 | +0.19% | previous_locations_feed | ✅ PASS |
+| lockers | 1035 | 1035 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | partners | 449 | 449 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1617 | 1619 | +2 | +0.12% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1616 | 1618 | +2 | +0.12% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| tcCodes | 1619 | 1619 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1618 | 1618 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -96,22 +96,18 @@
 
 ---
 
-## Added Locations (3)
+## Added Locations (0)
 
-- `H852CD28P` [順豐智能櫃] 自助櫃 順利紀律部隊宿舍三樓平台 -- 順利紀律部隊宿舍三樓平台(近第3座)(只供住戶使用)*
-- `H852CH29P` [順豐智能櫃] 自助櫃 秀茂坪紀律部隊宿舍 -- 秀茂坪紀律部隊宿舍地下(只供住戶使用)*
-- `H852D057P` [順豐智能櫃] 自助櫃 荔景紀律部隊宿舍 -- 荔景紀律部隊宿舍二樓平台(近第3座)(只供住戶使用)*
+*(No added locations)*
 
 ---
 
-## Removed Locations (1)
+## Removed Locations (0)
 
-- `H852Z004P` [順豐智能櫃] 自助櫃 順豐大廈9樓IT簡版櫃(只限指定人仕使用) -- 123青衣航運路36號順豐大廈9樓IT簡版櫃(只限指定人仕使用)*
+*(No removed locations)*
 
 ---
 
-## Updated Locations (1)
+## Updated Locations (0)
 
-- `H852CD13P` 自助櫃 順利紀律部隊宿舍地下
-  - name: `"自助櫃 彩虹順利紀律部隊宿舍"` -> `"自助櫃 順利紀律部隊宿舍地下"`
-  - name_en: `"Next to Lift Lobby, G/F, Shun Lee Disciplined Services Quarters, 32 Lee On Road, Choi Hung, Kowloon(Residentsonly)*"` -> `"G/F Shun Lee Disciplined Services Quarters"`
+*(No updated locations)*

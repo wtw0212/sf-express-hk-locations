@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "source_retrieved_at": "2026-12-19 12:20 (HKT UTC+8)",
-  "generated_at": "2026-12-19 12:20 (HKT UTC+8)",
-  "retrieved_at": "2026-12-19 12:20 (HKT UTC+8)",
+  "source_retrieved_at": "2026-12-20 12:01 (HKT UTC+8)",
+  "generated_at": "2026-12-20 12:01 (HKT UTC+8)",
+  "retrieved_at": "2026-12-20 12:01 (HKT UTC+8)",
   "counts": {
     "total": 1623,
     "stores": 139,
@@ -280,14 +280,14 @@
   },
   "source_integrity": {
     "api_tc": {
-      "raw_snapshot_sha256": "bb46620e376597e08e1f6b7c69d550f561aa1f01f55bde2b40dc0a44a6c5f91f",
+      "raw_snapshot_sha256": "a79c15705c8e95b85ec39cc5fadda777197d306591d18e599cc97a4b62a97717",
       "semantic_sha256": "26e61d378dd16d0cc95a6298cc429d3897157f047ad22884c22906a8cba8231c",
       "record_count": 1619,
       "duplicate_codes": [],
       "record_hashes_ref": "/sources/api_tc/record_hashes"
     },
     "api_en": {
-      "raw_snapshot_sha256": "4b2eca980496a42e66caef083bafc71a30db32de60dc88602540550af77c3f5c",
+      "raw_snapshot_sha256": "b545b8be86bb19fe6c1c30e58fe8912ed4b4e4869e5ca9cd518065c36705499c",
       "semantic_sha256": "691d72451aa913211d04a109e37110bfb9a376e1a78501316a81028b9f670e72",
       "record_count": 1618,
       "duplicate_codes": [],

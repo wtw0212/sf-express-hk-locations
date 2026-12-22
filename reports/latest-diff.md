@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-21 12:34 (HKT UTC+8)`
+> **Last Updated**: `2026-12-22 13:53 (HKT UTC+8)`
 
 ---
 
@@ -9,14 +9,14 @@
 | Metric | Count |
 | :--- | :--- |
 | **Previous total** | 1623 |
-| **Current total** | 1623 |
+| **Current total** | 1622 |
 | **Stores** | 139 |
-| **Lockers** | 1035 |
-| **Partners** | 449 |
-| **Added** | 0 |
-| **Removed** | 0 |
-| **Updated** | 0 |
-| **Unchanged** | 1623 |
+| **Lockers** | 1036 |
+| **Partners** | 447 |
+| **Added** | 2 |
+| **Removed** | 3 |
+| **Updated** | 1 |
+| **Unchanged** | 1619 |
 
 ---
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1623 | 1623 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| total | 1623 | 1622 | -1 | -0.06% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| lockers | 1035 | 1035 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| partners | 449 | 449 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1619 | 1619 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1618 | 1618 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| lockers | 1035 | 1036 | +1 | +0.1% | previous_locations_feed | ✅ PASS |
+| partners | 449 | 447 | -2 | -0.45% | previous_locations_feed | ✅ PASS |
+| tcCodes | 1619 | 1618 | -1 | -0.06% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1618 | 1617 | -1 | -0.06% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -39,8 +39,8 @@
 | :--- | :--- |
 | TC API areas | 112/112 succeeded |
 | EN API areas | 112/112 succeeded |
-| TC unique codes | 1619 |
-| EN unique codes | 1618 |
+| TC unique codes | 1618 |
+| EN unique codes | 1617 |
 | Partner PDF HTTP Success | 8/8 |
 | Partner PDF Parser Completed | 8/8 |
 | Partner PDF Semantic Success | 5/8 |
@@ -50,9 +50,9 @@
 | PDF Quarantine Ratio | 2.6% |
 | SSR records | 190 |
 | Bilingual match rate | 99.9% |
-| District resolved | 1623 |
+| District resolved | 1622 |
 | District unresolved | 0 |
-| With English data | 1618 |
+| With English data | 1617 |
 | Missing English | 5 |
 
 ---
@@ -63,7 +63,7 @@
 | :--- | :--- |
 | **Pipeline Blocking Errors** | 0 |
 | **Pipeline Execution Warnings** | 5 |
-| **Record Quality Warnings** | 244 |
+| **Record Quality Warnings** | 242 |
 | **Record Quality Info Flags** | 60 |
 | **Record Quality Errors** | 0 |
 
@@ -74,10 +74,10 @@
 | Flag Type | Count |
 | :--- | :--- |
 | SOURCE_TC_EN_STREET_NUMBER_CONFLICT | 93 |
-| ENGLISH_FIELD_CONTAINS_CJK | 85 |
+| ENGLISH_FIELD_CONTAINS_CJK | 84 |
 | ADMIN_DISTRICT_ALIAS_APPLIED | 42 |
 | SOURCE_TC_EN_UNIT_CONFLICT | 38 |
-| SOURCE_TC_EN_BUSINESS_HOURS_CONFLICT | 20 |
+| SOURCE_TC_EN_BUSINESS_HOURS_CONFLICT | 19 |
 | DUPLICATE_ADDRESS_SUFFIX | 10 |
 | MISSING_ENGLISH_RECORD | 5 |
 | SOURCE_FORMATTING_ARTIFACT | 4 |
@@ -96,18 +96,23 @@
 
 ---
 
-## Added Locations (0)
+## Added Locations (2)
 
-*(No added locations)*
-
----
-
-## Removed Locations (0)
-
-*(No removed locations)*
+- `H852EX01P` [順豐智能櫃] 自助櫃 中環海濱活動空間AIA嘉年華(1號櫃) -- 中環海濱活動空間AIA嘉年華 1號櫃
+- `H852EX02P` [順豐智能櫃] 自助櫃 中環海濱活動空間AIA嘉年華(2號櫃) -- 中環海濱活動空間AIA嘉年華 2號櫃
 
 ---
 
-## Updated Locations (0)
+## Removed Locations (3)
 
-*(No updated locations)*
+- `852B3001` [順豐合作點] 合作點 淘寶集運自提點 -- 九龍大角咀鐵樹街7號金旺閣11號鋪(富多來商場一期公園仔對面) 淘寶集運自提點**
+- `852LA3008` [順豐合作點] 合作店 GS集運王瑞景大廈 -- 葵涌和宜和道瑞景大廈商場一樓13號鋪(GS集運王瑞景大廈)*
+- `H852BA58P` [順豐智能櫃] 自助櫃 深水埗石硤尾街(洗衣點) -- 石硤尾石硤尾街12號B號鋪(洗衣點)*
+
+---
+
+## Updated Locations (1)
+
+- `852PCL` 柴灣國貿中心順豐站
+  - business_hours_en: `"Mon to Fri 11:00-21:00; Sun & Public Holidays Closed; Sat 12:00-20:00"` -> `"Mon to Fri 12:00-21:00; Sun & Public Holidays Closed; Sat 12:00-20:00"`
+  - quality_flags: -SOURCE_TC_EN_BUSINESS_HOURS_CONFLICT

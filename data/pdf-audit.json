@@ -1,82 +1,82 @@
 {
-  "source_retrieved_at": "2026-12-21 12:34 (HKT UTC+8)",
-  "generated_at": "2026-12-21 12:34 (HKT UTC+8)",
+  "source_retrieved_at": "2026-12-22 13:53 (HKT UTC+8)",
+  "generated_at": "2026-12-22 13:53 (HKT UTC+8)",
   "documents": {
     "OK_HK_TC": {
       "source_key": "OK_HK_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_HK_TC_810b70d735.pdf",
-      "document_retrieved_at": "2026-12-21T04:34:50.398Z",
+      "document_retrieved_at": "2026-12-22T05:54:40.898Z",
       "document_binary_sha256": "cd9b96cd41100445ab43de312613972d8a0c85dce9eac4e9146e5070fbf22ec5",
       "extracted_text_sha256": "205d17171e6d127fed658e4bcdee0266311a3d0719cfbc4cc4fb61fa18b463d1"
     },
     "OK_KLN_TC": {
       "source_key": "OK_KLN_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_KLN_TC_fb9d070cdb.pdf",
-      "document_retrieved_at": "2026-12-21T04:34:50.641Z",
+      "document_retrieved_at": "2026-12-22T05:54:41.114Z",
       "document_binary_sha256": "a766e456c40e0736f7553bbcdccf69d1fe7af534ff65feadaa690b16ea7dcddb",
       "extracted_text_sha256": "9441a64fa0c82edc6bb2f6f41a38d55a790596a83822361d2ca21f2d362f663f"
     },
     "OK_NT_TC": {
       "source_key": "OK_NT_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_NT_TC_6df1516024.pdf",
-      "document_retrieved_at": "2026-12-21T04:34:51.547Z",
+      "document_retrieved_at": "2026-12-22T05:54:41.585Z",
       "document_binary_sha256": "da00d88f857ac928280e4affeb642ca3fece866c4138a689f9ded8ef1fd94938",
       "extracted_text_sha256": "bf8288368d1cc33b7a512ac9af5ec3a73a35924a63dfe328f575ccbfb6e81133"
     },
     "OK_IL_TC": {
       "source_key": "OK_IL_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_IL_TC_78edfa0b85.pdf",
-      "document_retrieved_at": "2026-12-21T04:34:51.638Z",
+      "document_retrieved_at": "2026-12-22T05:54:41.703Z",
       "document_binary_sha256": "aa0139ed2295e719d1bb929cd193cd96a796352cbcc001e61f5845288d8bf6f6",
       "extracted_text_sha256": "f533a531a655c22a52b0d3b0bde1bde28773ec0b0dcdb9c9c4bb84566e8d4789"
     },
     "ASP_HK_TC": {
       "source_key": "ASP_HK_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_HK_TC_974ad5c1ba.pdf",
-      "document_retrieved_at": "2026-12-21T04:34:51.789Z",
+      "document_retrieved_at": "2026-12-22T05:54:41.870Z",
       "document_binary_sha256": "fe1312ff3d69fbe6069e23f99528332242cf1450aa3ae6c3171cbe6e10fd2b6b",
       "extracted_text_sha256": "ed0d188482a6f1f54f8919c6671279ff6e72e6887fbd35f910c66c304f6852f1"
     },
     "ASP_KLN_TC": {
       "source_key": "ASP_KLN_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_KLN_TC_8c8e57432f.pdf",
-      "document_retrieved_at": "2026-12-21T04:34:51.950Z",
+      "document_retrieved_at": "2026-12-22T05:54:42.217Z",
       "document_binary_sha256": "f5da0cec46d3e7722dc610a5604afe190a993024d3cdfced302e56cfc346cf50",
       "extracted_text_sha256": "067bdb5c2c95b125833f888e38a8a203805fa60fd7141a4ad2e2e0857bafd0d6"
     },
     "ASP_NT_TC": {
       "source_key": "ASP_NT_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_NT_TC_307f591507.pdf",
-      "document_retrieved_at": "2026-12-21T04:34:52.144Z",
+      "document_retrieved_at": "2026-12-22T05:54:42.480Z",
       "document_binary_sha256": "8bae30d2a8612d917f2a3aee925d84749f6f5682f361afe1b6dd4f8bd59211ea",
       "extracted_text_sha256": "4aa97c7aacccd1c076a538bbc29d1f3f28d8be553724a02cb4d307bab0c1be35"
     },
     "ASP_ISLANDS_TC": {
       "source_key": "ASP_ISLANDS_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_Islands_TC_aa3d66b729.pdf",
-      "document_retrieved_at": "2026-12-21T04:34:52.281Z",
+      "document_retrieved_at": "2026-12-22T05:54:42.680Z",
       "document_binary_sha256": "4c7efbac82092a3631acdf241b98fee6ab00308f55fe9570c443f25ddbbf4703",
       "extracted_text_sha256": "d5cdd55ac26073d4b1f3e73f89f3de52aa3421c3f6f9b8b58098cd8a1de63a1e"
     }
   },
   "summary": {
     "parsed_pdf_record_count": 416,
-    "api_pdf_conflict_count": 408,
-    "api_pdf_difference_count": 408,
+    "api_pdf_conflict_count": 406,
+    "api_pdf_difference_count": 406,
     "reviewed_pdf_drift_count": 0,
     "entry_classification_counts": {
-      "semantic_conflict": 408,
+      "semantic_conflict": 406,
       "name_specificity_difference": 0,
       "formatting_difference": 0,
       "equivalent_difference": 0
     },
     "field_classification_counts": {
-      "semantic_conflict": 886,
+      "semantic_conflict": 880,
       "name_specificity_difference": 205,
       "formatting_difference": 1,
       "equivalent_difference": 127
     },
-    "new_pdf_only_candidate_count": 6,
+    "new_pdf_only_candidate_count": 8,
     "missing_reviewed_record_count": 0,
     "quarantined_record_count": 11
   },
@@ -11621,43 +11621,6 @@
       }
     },
     {
-      "code": "852B3001",
-      "api_name": "合作點 淘寶集運自提點",
-      "pdf_name": "大角咀淘寶集運自提點",
-      "api_address": "九龍大角咀鐵樹街7號金旺閣11號鋪(富多來商場一期公園仔對面) 淘寶集運自提點**",
-      "pdf_address": "九龍大角咀金旺閣11號鋪(富多來商場一期公園仔對 面)",
-      "api_business_hours": "12:30-19:30",
-      "pdf_business_hours": "星期一至六: 12:30-19:30 星期日、公眾假期: 休息",
-      "differing_fields": [
-        "name",
-        "address",
-        "business_hours"
-      ],
-      "classification": "semantic_conflict",
-      "comparison": {
-        "name": {
-          "canonical": "合作點 淘寶集運自提點",
-          "pdf": "大角咀淘寶集運自提點",
-          "classification": "semantic_conflict"
-        },
-        "address": {
-          "canonical": "九龍大角咀鐵樹街7號金旺閣11號鋪(富多來商場一期公園仔對面) 淘寶集運自提點**",
-          "pdf": "九龍大角咀金旺閣11號鋪(富多來商場一期公園仔對 面)",
-          "classification": "semantic_conflict"
-        },
-        "business_hours": {
-          "canonical": "12:30-19:30",
-          "pdf": "星期一至六: 12:30-19:30 星期日、公眾假期: 休息",
-          "classification": "semantic_conflict"
-        }
-      },
-      "document_id": "ASP_KLN_TC",
-      "parser_location": {
-        "row_index": 2,
-        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 大角咀淘寶集運自提點852B3001 九龍大角咀金旺閣11號鋪(富多來商場一期公園仔對 面)^852B3001^ 取件 星期一至六: 12:30-19:30 星期日、公眾假期: 休息"
-      }
-    },
-    {
       "code": "852CB3003",
       "api_name": "合作點 壹路易有限公司",
       "pdf_name": "觀塘壹路易有限公司",
@@ -13588,43 +13551,6 @@
       }
     },
     {
-      "code": "852LA3008",
-      "api_name": "合作店 GS集運王瑞景大廈",
-      "pdf_name": "葵涌GS集運王（瑞景大廈）",
-      "api_address": "葵涌和宜和道瑞景大廈商場一樓13號鋪(GS集運王瑞景大廈)*",
-      "pdf_address": "葵涌和宜和道瑞景大廈商場一樓13號舖",
-      "api_business_hours": "13:30-19:30 周六:13:30-19:30",
-      "pdf_business_hours": "星期一至六:13:30-19:30 星期日及公眾假期:休息",
-      "differing_fields": [
-        "name",
-        "address",
-        "business_hours"
-      ],
-      "classification": "semantic_conflict",
-      "comparison": {
-        "name": {
-          "canonical": "合作店 GS集運王瑞景大廈",
-          "pdf": "葵涌GS集運王（瑞景大廈）",
-          "classification": "semantic_conflict"
-        },
-        "address": {
-          "canonical": "葵涌和宜和道瑞景大廈商場一樓13號鋪(GS集運王瑞景大廈)*",
-          "pdf": "葵涌和宜和道瑞景大廈商場一樓13號舖",
-          "classification": "semantic_conflict"
-        },
-        "business_hours": {
-          "canonical": "13:30-19:30 周六:13:30-19:30",
-          "pdf": "星期一至六:13:30-19:30 星期日及公眾假期:休息",
-          "classification": "semantic_conflict"
-        }
-      },
-      "document_id": "ASP_NT_TC",
-      "parser_location": {
-        "row_index": 22,
-        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 葵涌 GS集運王（瑞景大 廈） 852LA3008葵涌和宜和道瑞景大廈商場一樓13號舖^852LA3008^取件 星期一至六:13:30-19:30 星期日及公眾假期:休息"
-      }
-    },
-    {
       "code": "852UC3001",
       "api_name": "合作店 進達餐廳",
       "pdf_name": "藍地進達餐廳",
@@ -15203,6 +15129,19 @@
       }
     },
     {
+      "code": "852B3001",
+      "name": "大角咀淘寶集運自提點",
+      "address": "九龍大角咀金旺閣11號鋪(富多來商場一期公園仔對 面)",
+      "district": null,
+      "sub_district": "大角咀",
+      "business_hours": "星期一至六: 12:30-19:30 星期日、公眾假期: 休息",
+      "document_id": "ASP_KLN_TC",
+      "parser_location": {
+        "row_index": 2,
+        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 大角咀淘寶集運自提點852B3001 九龍大角咀金旺閣11號鋪(富多來商場一期公園仔對 面)^852B3001^ 取件 星期一至六: 12:30-19:30 星期日、公眾假期: 休息"
+      }
+    },
+    {
       "code": "852J3006",
       "name": "黃大仙醉Chill",
       "address": "九龍黃大仙龍翔道136號黃大仙上邨黃大仙中心北館 二樓N210B號舖",
@@ -15226,6 +15165,19 @@
       "parser_location": {
         "row_index": 28,
         "raw_row": "快件限制 土瓜灣長旺辦館852KA3001馬頭圍村玫瑰樓地下111號鋪^852KA3001^取件 星期一至五: 10:00-20:00 星期六、星期日、公眾假期: 休息"
+      }
+    },
+    {
+      "code": "852LA3008",
+      "name": "葵涌GS集運王（瑞景大廈）",
+      "address": "葵涌和宜和道瑞景大廈商場一樓13號舖",
+      "district": null,
+      "sub_district": "葵涌",
+      "business_hours": "星期一至六:13:30-19:30 星期日及公眾假期:休息",
+      "document_id": "ASP_NT_TC",
+      "parser_location": {
+        "row_index": 22,
+        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 葵涌 GS集運王（瑞景大 廈） 852LA3008葵涌和宜和道瑞景大廈商場一樓13號舖^852LA3008^取件 星期一至六:13:30-19:30 星期日及公眾假期:休息"
       }
     }
   ],

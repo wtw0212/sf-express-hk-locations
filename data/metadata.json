@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "source_retrieved_at": "2026-12-23 13:11 (HKT UTC+8)",
-  "generated_at": "2026-12-23 13:11 (HKT UTC+8)",
-  "retrieved_at": "2026-12-23 13:11 (HKT UTC+8)",
+  "source_retrieved_at": "2026-12-24 13:17 (HKT UTC+8)",
+  "generated_at": "2026-12-24 13:17 (HKT UTC+8)",
+  "retrieved_at": "2026-12-24 13:17 (HKT UTC+8)",
   "counts": {
     "total": 1623,
     "stores": 139,
@@ -11,10 +11,10 @@
   },
   "count_deltas": {
     "total": {
-      "previous": 1622,
+      "previous": 1623,
       "current": 1623,
-      "delta": 1,
-      "delta_pct": 0.06,
+      "delta": 0,
+      "delta_pct": 0,
       "baseline_available": true,
       "baseline_source": "previous_locations_feed",
       "gate_result": "pass"
@@ -29,10 +29,10 @@
       "gate_result": "pass"
     },
     "lockers": {
-      "previous": 1036,
+      "previous": 1037,
       "current": 1037,
-      "delta": 1,
-      "delta_pct": 0.1,
+      "delta": 0,
+      "delta_pct": 0,
       "baseline_available": true,
       "baseline_source": "previous_locations_feed",
       "gate_result": "pass"
@@ -47,19 +47,19 @@
       "gate_result": "pass"
     },
     "tcCodes": {
-      "previous": 1618,
+      "previous": 1619,
       "current": 1619,
-      "delta": 1,
-      "delta_pct": 0.06,
+      "delta": 0,
+      "delta_pct": 0,
       "baseline_available": true,
       "baseline_source": "previous_metadata.coverage.tc_record_count",
       "gate_result": "pass"
     },
     "enCodes": {
-      "previous": 1617,
+      "previous": 1618,
       "current": 1618,
-      "delta": 1,
-      "delta_pct": 0.06,
+      "delta": 0,
+      "delta_pct": 0,
       "baseline_available": true,
       "baseline_source": "previous_metadata.coverage.en_record_count",
       "gate_result": "pass"
@@ -87,7 +87,7 @@
       "semantic_success_count": 5,
       "partial_quality_failure_count": 3,
       "failed_count": 0,
-      "valid_record_count": 414,
+      "valid_record_count": 413,
       "quarantined_record_count": 11,
       "quarantine_ratio": 0.0259,
       "cross_pdf_duplicate_conflict_count": 0,
@@ -205,13 +205,13 @@
           "semantic_ok": false,
           "within_quality_threshold": true,
           "attempts": 1,
-          "raw_code_count": 65,
-          "candidate_count": 62,
-          "valid_record_count": 59,
+          "raw_code_count": 64,
+          "candidate_count": 61,
+          "valid_record_count": 58,
           "quarantined_record_count": 3,
           "duplicate_code_count": 0,
           "duplicate_conflict_count": 0,
-          "quarantine_ratio": 0.0484
+          "quarantine_ratio": 0.0492
         },
         {
           "source_key": "ASP_ISLANDS_TC",
@@ -247,7 +247,7 @@
       "api_canonical_count": 1619,
       "ssr_only_count": 2,
       "reviewed_pdf_supplement_count": 2,
-      "unreviewed_pdf_candidate_count": 7
+      "unreviewed_pdf_candidate_count": 6
     }
   },
   "coverage": {
@@ -259,7 +259,7 @@
   },
   "quality": {
     "pipeline_blocking_errors": 0,
-    "pipeline_warnings": 6,
+    "pipeline_warnings": 5,
     "record_flag_counts_by_severity": {
       "info": 60,
       "warning": 243,
@@ -280,14 +280,14 @@
   },
   "source_integrity": {
     "api_tc": {
-      "raw_snapshot_sha256": "c84254b4ebaecfdd345327288c254a27bedc765e6d35d2caf0e486a6a41aae57",
+      "raw_snapshot_sha256": "014a3a03f4449a7cf70d19bba0bcc84a82779d38fc81b45966dac915e5fd438f",
       "semantic_sha256": "5aa0025dfabbe4b98da01f9584e498456a8902f52d88560034f83549886f3d31",
       "record_count": 1619,
       "duplicate_codes": [],
       "record_hashes_ref": "/sources/api_tc/record_hashes"
     },
     "api_en": {
-      "raw_snapshot_sha256": "c2d84c960692c70d1d67f4dd02e0c49734edd594fe2b11c8ba0a904cc16a8080",
+      "raw_snapshot_sha256": "fe60b6a6fe7b6ec85527e7f84f38bac386864bd74697eb58eb61591706858f5d",
       "semantic_sha256": "5fd36ea4654cd9e3aa6a88a4d0af39c216a1f2e1082e6f7ae140ece7d1320d09",
       "record_count": 1618,
       "duplicate_codes": [],
@@ -785,7 +785,7 @@
       "duplicate_codes": []
     },
     "partner_pdf": {
-      "semantic_sha256": "8871bb47f52679a168405a5724ad39b1bbef84e4e1ea3bfccfbb496e24a0cd78",
+      "semantic_sha256": "47aa7c3fcfdb748b6f3730d6a702db4829d3f0f7159f35a2725109f6a6cea2d3",
       "document_count": 8
     }
   }

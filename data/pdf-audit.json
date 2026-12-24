@@ -1,66 +1,66 @@
 {
-  "source_retrieved_at": "2026-12-23 13:11 (HKT UTC+8)",
-  "generated_at": "2026-12-23 13:11 (HKT UTC+8)",
+  "source_retrieved_at": "2026-12-24 13:17 (HKT UTC+8)",
+  "generated_at": "2026-12-24 13:17 (HKT UTC+8)",
   "documents": {
     "OK_HK_TC": {
       "source_key": "OK_HK_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_HK_TC_810b70d735.pdf",
-      "document_retrieved_at": "2026-12-23T05:12:35.422Z",
+      "document_retrieved_at": "2026-12-24T05:18:21.206Z",
       "document_binary_sha256": "cd9b96cd41100445ab43de312613972d8a0c85dce9eac4e9146e5070fbf22ec5",
       "extracted_text_sha256": "205d17171e6d127fed658e4bcdee0266311a3d0719cfbc4cc4fb61fa18b463d1"
     },
     "OK_KLN_TC": {
       "source_key": "OK_KLN_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_KLN_TC_fb9d070cdb.pdf",
-      "document_retrieved_at": "2026-12-23T05:12:35.733Z",
+      "document_retrieved_at": "2026-12-24T05:18:21.378Z",
       "document_binary_sha256": "a766e456c40e0736f7553bbcdccf69d1fe7af534ff65feadaa690b16ea7dcddb",
       "extracted_text_sha256": "9441a64fa0c82edc6bb2f6f41a38d55a790596a83822361d2ca21f2d362f663f"
     },
     "OK_NT_TC": {
       "source_key": "OK_NT_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_NT_TC_6df1516024.pdf",
-      "document_retrieved_at": "2026-12-23T05:12:36.013Z",
+      "document_retrieved_at": "2026-12-24T05:18:21.555Z",
       "document_binary_sha256": "da00d88f857ac928280e4affeb642ca3fece866c4138a689f9ded8ef1fd94938",
       "extracted_text_sha256": "bf8288368d1cc33b7a512ac9af5ec3a73a35924a63dfe328f575ccbfb6e81133"
     },
     "OK_IL_TC": {
       "source_key": "OK_IL_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_IL_TC_78edfa0b85.pdf",
-      "document_retrieved_at": "2026-12-23T05:12:36.098Z",
+      "document_retrieved_at": "2026-12-24T05:18:21.627Z",
       "document_binary_sha256": "aa0139ed2295e719d1bb929cd193cd96a796352cbcc001e61f5845288d8bf6f6",
       "extracted_text_sha256": "f533a531a655c22a52b0d3b0bde1bde28773ec0b0dcdb9c9c4bb84566e8d4789"
     },
     "ASP_HK_TC": {
       "source_key": "ASP_HK_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_HK_TC_974ad5c1ba.pdf",
-      "document_retrieved_at": "2026-12-23T05:12:36.219Z",
+      "document_retrieved_at": "2026-12-24T05:18:21.724Z",
       "document_binary_sha256": "fe1312ff3d69fbe6069e23f99528332242cf1450aa3ae6c3171cbe6e10fd2b6b",
       "extracted_text_sha256": "ed0d188482a6f1f54f8919c6671279ff6e72e6887fbd35f910c66c304f6852f1"
     },
     "ASP_KLN_TC": {
       "source_key": "ASP_KLN_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_KLN_TC_8c8e57432f.pdf",
-      "document_retrieved_at": "2026-12-23T05:12:36.348Z",
+      "document_retrieved_at": "2026-12-24T05:18:21.840Z",
       "document_binary_sha256": "7c79b24ed7a6ae93fe4f7342306450a009c3e55bbbc67e14d5b6e3f2cc4d8d91",
       "extracted_text_sha256": "556c689d62e1ffd0511b0730014adb22b2cc63cd0a2034df1a7a20ab87a51d0f"
     },
     "ASP_NT_TC": {
       "source_key": "ASP_NT_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_NT_TC_307f591507.pdf",
-      "document_retrieved_at": "2026-12-23T05:12:36.519Z",
-      "document_binary_sha256": "8bae30d2a8612d917f2a3aee925d84749f6f5682f361afe1b6dd4f8bd59211ea",
-      "extracted_text_sha256": "4aa97c7aacccd1c076a538bbc29d1f3f28d8be553724a02cb4d307bab0c1be35"
+      "document_retrieved_at": "2026-12-24T05:18:21.972Z",
+      "document_binary_sha256": "04dfbde684274d0b78d2b3855baab13dab3b0299fa862a15819d03aaad5ed9f6",
+      "extracted_text_sha256": "5692f541036098c62727d84807af019f400d27f287cec9cce66430f002625167"
     },
     "ASP_ISLANDS_TC": {
       "source_key": "ASP_ISLANDS_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_Islands_TC_aa3d66b729.pdf",
-      "document_retrieved_at": "2026-12-23T05:12:36.650Z",
+      "document_retrieved_at": "2026-12-24T05:18:22.053Z",
       "document_binary_sha256": "95428401f3ca4a5d08f4aaea92e49cb2682c987660f89537210caa317e3d67ee",
       "extracted_text_sha256": "e2fba597e53d6f513c079e59329dc44617f2dd286411344f1e2ab95f5b9b4b4d"
     }
   },
   "summary": {
-    "parsed_pdf_record_count": 414,
+    "parsed_pdf_record_count": 413,
     "api_pdf_conflict_count": 405,
     "api_pdf_difference_count": 405,
     "reviewed_pdf_drift_count": 0,
@@ -76,7 +76,7 @@
       "formatting_difference": 1,
       "equivalent_difference": 127
     },
-    "new_pdf_only_candidate_count": 7,
+    "new_pdf_only_candidate_count": 6,
     "missing_reviewed_record_count": 0,
     "quarantined_record_count": 11
   },
@@ -13583,7 +13583,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 23,
+        "row_index": 22,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 藍地進達餐廳852UC3001 屯門區藍地青磚 圍五柳路311號^852UC3001^ 取件 星期一至五: 13:00-19:00 星期六:11:00-16:00 星期日、公眾假期: 11:00-16:00"
       }
     },
@@ -13620,7 +13620,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 24,
+        "row_index": 23,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荔景豪由仔士多852D3002新界葵涌念祖街1號祖堯坊A座1樓104號鋪^852D3002^取件 星期一至五: 13:00-20:00 星期六: 13:00-17:00 星期日、公眾假期: 休息"
       }
     },
@@ -13657,7 +13657,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 25,
+        "row_index": 24,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荔景祖堯點852DA3003葵湧荔景念祖街1號祖堯坊A座1樓A103號^852DA3003^取件 星期一至五:11:00-20:00 星期六：12:00-20：00 星期日、公眾假期: 休息"
       }
     },
@@ -13694,8 +13694,8 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 26,
-        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荔景港聯藥業852D3001新界荔景麗瑤邨富瑤樓6號舖^852D3001^取件 星期一至六:11:00-19:00(13:00- 14:00休息) 星期日、公眾假期: 休息 體積: 53 x 32 x 23 cm 重量: 15公斤或以下 服務時間 (星期一至日及公眾假期)"
+        "row_index": 25,
+        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荔景港聯藥業852D3001新界荔景麗瑤邨富瑤樓6號舖^852D3001^取件 星期一至六:11:00-19:00(13:00- 14:00休息) 星期日、公眾假期: 休息"
       }
     },
     {
@@ -13731,8 +13731,8 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 27,
-        "raw_row": "快件限制 馬鞍山忠誠鞋業852FE3001沙田馬鞍山恆安商場2樓209號舖^852FE3001^取件/本地寄件 星期一至六: 10:30-19:00 公眾假期: 11:00-18:00 星期日: 休息"
+        "row_index": 26,
+        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 馬鞍山忠誠鞋業852FE3001沙田馬鞍山恆安商場2樓209號舖^852FE3001^取件/本地寄件 星期一至六: 10:30-19:00 公眾假期: 11:00-18:00 星期日: 休息 體積: 53 x 32 x 23 cm 重量: 15公斤或以下 服務時間 (星期一至日及公眾假期)"
       }
     },
     {
@@ -13768,8 +13768,8 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 28,
-        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 馬鞍山錦英苑自提點852FE3012馬鞍山錦英苑街市16號^852FE3012^取件 星期一至六:12:00-20:00 星期日及公眾假期:12:00-18:00"
+        "row_index": 27,
+        "raw_row": "快件限制 馬鞍山錦英苑自提點852FE3012馬鞍山錦英苑街市16號^852FE3012^取件 星期一至六:12:00-20:00 星期日及公眾假期:12:00-18:00"
       }
     },
     {
@@ -13805,7 +13805,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 30,
+        "row_index": 29,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 青衣大王下便利店852GH3001青衣大王下村16號地下^852GH3001^取件 星期一至日: 10:00-20:00 公眾假期: 休息"
       }
     },
@@ -13842,7 +13842,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 31,
+        "row_index": 30,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 青衣康美創造實業852G3003新界青衣涌美老屋村20號地下^852G3003^取件 星期一至六: 13:00-22:00 星期日: 13:00-18:00，公眾假期: 休"
       }
     },
@@ -13879,7 +13879,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 32,
+        "row_index": 31,
         "raw_row": "息 體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荃灣TOKO MAWAR852GH3010深井青山公路42號陳記廣場後座地下L舖^852GH3010^取件 星期一至六: 10:00-18:00 星期日、公眾假期: 10:00-18:00"
       }
     },
@@ -13916,7 +13916,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 33,
+        "row_index": 32,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荃灣提點坪有限公司852G3004新界荃灣石圍角邨石芳樓210號舖^852G3004^取件 星期一至六: 12:00-20:30 星期日、公眾假期: 休息"
       }
     },
@@ -13953,7 +13953,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 34,
+        "row_index": 33,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荃灣斜角巷（荃立方）852GA3003新界荃灣海壩街荃立方2樓S64號鋪^852GA3003^取件 星期一至六: 12:00-20:00 星期日13:00-18:00 公眾假期: 休息"
       }
     },
@@ -13990,7 +13990,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 35,
+        "row_index": 34,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荃灣自取駅公司852GA3013 荃灣海濱花園2座海珠閣地下2號鋪(A平台電梯地下出 口)^852GA3013^ 取件 星期一至五:13:00-20:30 星期六:3:00-18:00 星期日及公眾假期:休息"
       }
     },
@@ -14027,7 +14027,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 36,
+        "row_index": 35,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荃灣荃豐自提點852GA3014 新界荃灣西樓角路138-168號荃豐中心商場地下A10*荃豐自 提點（14:00-15:00午休）^852GA3014^ 取件 星期一至五:11:30-20:00 星期六:10:00-18:00 星期日及公眾假期:10:00-18:00 （14:00-15:00午休）"
       }
     },
@@ -14064,8 +14064,8 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 39,
-        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荃灣BeeMall852GA3010荃灣荃景圍 187-195 號荃威花園二期七號鋪^852GA3010^取件 星期一至六:14:00-22:00 星期日及公眾假期:休息 體積: 53 x 32 x 23 cm 重量: 15公斤或以下 服務時間 (星期一至日及公眾假期)"
+        "row_index": 38,
+        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荃灣BeeMall852GA3010荃灣荃景圍 187-195 號荃威花園二期七號鋪^852GA3010^取件 星期一至六:14:00-22:00 星期日及公眾假期:休息"
       }
     },
     {
@@ -14101,8 +14101,8 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 40,
-        "raw_row": "快件限制 荃灣BONI SHOP TW852GA3011新界荃灣石圍角路石圍角新城地下108鋪^852GA3011^取件 星期一至六:08:00-19:00 星期日及公眾假期:09:00-18:00"
+        "row_index": 39,
+        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荃灣BONI SHOP TW852GA3011新界荃灣石圍角路石圍角新城地下108鋪^852GA3011^取件 星期一至六:08:00-19:00 星期日及公眾假期:09:00-18:00 體積: 53 x 32 x 23 cm 重量: 15公斤或以下 服務時間 (星期一至日及公眾假期)"
       }
     },
     {
@@ -14138,8 +14138,8 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 41,
-        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荃灣天空之城852GE3002 新界荃灣西樓角路202-216號荃昌中心昌寧商場地下G21號 舖^852GE3002^ 取件 星期一至五: 13:30-19:30 星期六: 12:00-18:00 星期日、公眾假期: 休息"
+        "row_index": 40,
+        "raw_row": "快件限制 荃灣天空之城852GE3002 新界荃灣西樓角路202-216號荃昌中心昌寧商場地下G21號 舖^852GE3002^ 取件 星期一至五: 13:30-19:30 星期六: 12:00-18:00 星期日、公眾假期: 休息"
       }
     },
     {
@@ -14175,7 +14175,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 42,
+        "row_index": 41,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 沙田28鞋店852FH3009新界沙田博康邨商場2座207鋪^852FH3009^取件 星期一至五:13:00-20:00 星期六及星期日:11:00-16:00 公眾假期:休息"
       }
     },
@@ -14212,7 +14212,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 43,
+        "row_index": 42,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 上水千品城852A3004新界上水天平邨天明樓地下120號舖^852A3004^取件 星期一至五: 13:00-21:00 星期六至日:13:00-19:00 公眾假期:休息"
       }
     },
@@ -14249,7 +14249,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 44,
+        "row_index": 43,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 上水苦辛辛倉儲翠麗852A3018上水翠麗花園商場地下6號舖^852A3018^取件 星期一至六:13:00-21:00 星期日及公眾假期:休息"
       }
     },
@@ -14286,7 +14286,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 45,
+        "row_index": 44,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 上水臻成發展有限公司852A3022上水圍莆上村一巷20D^852A3022^取件 星期一至六:13:00-21:00 星期日及公眾假期:休息 體積: 53 x 32 x 23 cm 重量: 15公斤或以下 服務時間 (星期一至日及公眾假期)"
       }
     },
@@ -14323,7 +14323,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 46,
+        "row_index": 45,
         "raw_row": "快件限制 天水圍LUCKY STAR852UA3021天水圍新北江商場2樓148號舖^852UA3021^取件 星期一至六:14:00-20:00 星期日及公眾假期:休息"
       }
     },
@@ -14354,7 +14354,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 47,
+        "row_index": 46,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 屯門三江書報社852U3006屯門三聖邨豐漁樓地下S13鋪^852U3006^取件09:00-19:00"
       }
     },
@@ -14391,7 +14391,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 48,
+        "row_index": 47,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 屯門啟豐自提點852U3009屯門啟豐商場地下32號舖^852U3009^取件 星期一至五: 11:00-20:00 星期六:12:00-18:00 星期日及公眾假期:休息"
       }
     },
@@ -14428,7 +14428,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 49,
+        "row_index": 48,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 屯門大師藥房852U3017屯門石排頭徑1號卓爾廣場2樓215&216號舖^852U3017^取件 星期一至日: 11:00-20:00 公眾假期: 休息"
       }
     },
@@ -14465,7 +14465,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 50,
+        "row_index": 49,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 屯門MKMAMISHOP B852U3019新界屯門澤豐花園商場LG30號舖^852U3019^取件 星期一至五: 12:30-20:00 星期六: 13:00-18:00 星期日、公眾假期: 休息"
       }
     },
@@ -14502,7 +14502,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 51,
+        "row_index": 50,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 屯門多彩店（良景）852U3020田景路31號良景村良景廣場L411 LEVEL 4 COMM^852U3020^取件星期一至日、公眾假期: 11:30-20:30"
       }
     },
@@ -14545,7 +14545,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 52,
+        "row_index": 51,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 屯門韻瑤琴室852UD3001屯門掃管笏村249號村口^852UD3001^取件 星期一至五: 12:30-20:00 星期六:12:00-19:00 星期日、公眾假期: 休息"
       }
     },
@@ -14588,7 +14588,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 53,
+        "row_index": 52,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 屯門洪美藍星站852UC3002屯門藍地大街2號B鋪^852UC3002^取件 星期一至六:11:00-20:00 星期日及公眾假期:休息"
       }
     },
@@ -14625,7 +14625,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 54,
+        "row_index": 53,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 屯門CAR ONE852UC3004屯門新慶村422號地下^852UC3004^取件 星期一至日:09:00-19:00 公眾假期:休息"
       }
     },
@@ -14662,7 +14662,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 55,
+        "row_index": 54,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 西貢CS便利店852FE3005新界西貢井頭村36號地下^852FE3005^取件 星期一至五: 10:00-19:00 星期六:10:00-18:00 星期日、公眾假期: 休息"
       }
     },
@@ -14699,7 +14699,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 57,
+        "row_index": 56,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 新田奕豐士多852UB3006元朗青山公路潭美段下竹園村1A1號地下^852UB3006^取件 星期一至日: 13:30-21:00 公眾假期: 休息"
       }
     },
@@ -14736,7 +14736,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 58,
+        "row_index": 57,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 元朗NET MEAT SHOP852UB3007新界錦上路石湖塘石田路251A號地下^852UB3007^取件 星期一至五:11:00-20:00 星期六:11:00-19:30 星期日、公眾假期:休息 體積: 53 x 32 x 23 cm 重量: 15公斤或以下 服務時間 (星期一至日及公眾假期)"
       }
     },
@@ -14773,7 +14773,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 59,
+        "row_index": 58,
         "raw_row": "快件限制 元朗小虎士多852UA3013新界元朗公庵路馬田村122號^852UA3013^取件 星期一至日: 12:00-21:00 公眾假期: 休息"
       }
     },
@@ -14810,7 +14810,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 60,
+        "row_index": 59,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 元朗 90's CARWASH LIMITED 852UA3016香港新界元朗橫洲福喜街37號^852UA3016^取件星期一至日、公眾假期:13:00-00:00"
       }
     },
@@ -14847,7 +14847,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 61,
+        "row_index": 60,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 元朗串得起士多852UA3027元朗大樹下東路682號 （682飯堂）^852UA3027^取件 星期一至六:15:00-23:00 星期日、公眾假期:休息"
       }
     },
@@ -14884,7 +14884,7 @@
       },
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 62,
+        "row_index": 61,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 元朗包記士多852UA3033新界元朗水蕉新村58號^852UA3033^取件 星期一至六:14:30-23:30 星期日及公眾假期:休息"
       }
     },
@@ -15115,19 +15115,6 @@
       "parser_location": {
         "row_index": 27,
         "raw_row": "快件限制 土瓜灣長旺辦館852KA3001馬頭圍村玫瑰樓地下111號鋪^852KA3001^取件 星期一至五: 10:00-20:00 星期六、星期日、公眾假期: 休息"
-      }
-    },
-    {
-      "code": "852LA3008",
-      "name": "葵涌GS集運王（瑞景大廈）",
-      "address": "葵涌和宜和道瑞景大廈商場一樓13號舖",
-      "district": null,
-      "sub_district": "葵涌",
-      "business_hours": "星期一至六:13:30-19:30 星期日及公眾假期:休息",
-      "document_id": "ASP_NT_TC",
-      "parser_location": {
-        "row_index": 22,
-        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 葵涌 GS集運王（瑞景大 廈） 852LA3008葵涌和宜和道瑞景大廈商場一樓13號舖^852LA3008^取件 星期一至六:13:30-19:30 星期日及公眾假期:休息"
       }
     }
   ],
@@ -15392,7 +15379,7 @@
         "_source": "pdf_partner",
         "_source_url": "https://hk.sf-express.com/uploads/ASP_NT_TC_307f591507.pdf",
         "_parser_location": {
-          "row_index": 29,
+          "row_index": 28,
           "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 馬鞍山富寶花園百寶袋852FE3022新界馬鞍山富寶花園商場一樓F42^852FE3018^取件 星期一至五:13:00-20:00 星期六:13:00-18:00 星期日:休息，公眾假期:13:00-17:00"
         }
       },
@@ -15401,7 +15388,7 @@
       ],
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 29,
+        "row_index": 28,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 馬鞍山富寶花園百寶袋852FE3022新界馬鞍山富寶花園商場一樓F42^852FE3018^取件 星期一至五:13:00-20:00 星期六:13:00-18:00 星期日:休息，公眾假期:13:00-17:00"
       }
     },
@@ -15423,7 +15410,7 @@
         "_source": "pdf_partner",
         "_source_url": "https://hk.sf-express.com/uploads/ASP_NT_TC_307f591507.pdf",
         "_parser_location": {
-          "row_index": 37,
+          "row_index": 36,
           "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荃灣荃取營自取點852G3009荃灣沙咀道108號美華樓C2地舖^852G3006^取件 星期一至五:12:00-21:00 星期六:12:00-18:00 星期日:12:00-18:00 公眾假期:休息"
         }
       },
@@ -15432,7 +15419,7 @@
       ],
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 37,
+        "row_index": 36,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 荃灣荃取營自取點852G3009荃灣沙咀道108號美華樓C2地舖^852G3006^取件 星期一至五:12:00-21:00 星期六:12:00-18:00 星期日:12:00-18:00 公眾假期:休息"
       }
     },
@@ -15454,7 +15441,7 @@
         "_source": "pdf_partner",
         "_source_url": "https://hk.sf-express.com/uploads/ASP_NT_TC_307f591507.pdf",
         "_parser_location": {
-          "row_index": 56,
+          "row_index": 55,
           "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 西貢西徑士多852FE3017新界西貢西徑村32F地下^852F3017^取件 星期一至六:10:00-22:00 星期日及公眾假期:休息"
         }
       },
@@ -15463,7 +15450,7 @@
       ],
       "document_id": "ASP_NT_TC",
       "parser_location": {
-        "row_index": 56,
+        "row_index": 55,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 西貢西徑士多852FE3017新界西貢西徑村32F地下^852F3017^取件 星期一至六:10:00-22:00 星期日及公眾假期:休息"
       }
     }

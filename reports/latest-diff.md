@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-24 13:17 (HKT UTC+8)`
+> **Last Updated**: `2026-12-25 13:00 (HKT UTC+8)`
 
 ---
 

@@ -1,60 +1,60 @@
 {
-  "source_retrieved_at": "2026-12-24 13:17 (HKT UTC+8)",
-  "generated_at": "2026-12-24 13:17 (HKT UTC+8)",
+  "source_retrieved_at": "2026-12-25 13:00 (HKT UTC+8)",
+  "generated_at": "2026-12-25 13:00 (HKT UTC+8)",
   "documents": {
     "OK_HK_TC": {
       "source_key": "OK_HK_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_HK_TC_810b70d735.pdf",
-      "document_retrieved_at": "2026-12-24T05:18:21.206Z",
+      "document_retrieved_at": "2026-12-25T05:01:07.614Z",
       "document_binary_sha256": "cd9b96cd41100445ab43de312613972d8a0c85dce9eac4e9146e5070fbf22ec5",
       "extracted_text_sha256": "205d17171e6d127fed658e4bcdee0266311a3d0719cfbc4cc4fb61fa18b463d1"
     },
     "OK_KLN_TC": {
       "source_key": "OK_KLN_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_KLN_TC_fb9d070cdb.pdf",
-      "document_retrieved_at": "2026-12-24T05:18:21.378Z",
+      "document_retrieved_at": "2026-12-25T05:01:07.736Z",
       "document_binary_sha256": "a766e456c40e0736f7553bbcdccf69d1fe7af534ff65feadaa690b16ea7dcddb",
       "extracted_text_sha256": "9441a64fa0c82edc6bb2f6f41a38d55a790596a83822361d2ca21f2d362f663f"
     },
     "OK_NT_TC": {
       "source_key": "OK_NT_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_NT_TC_6df1516024.pdf",
-      "document_retrieved_at": "2026-12-24T05:18:21.555Z",
+      "document_retrieved_at": "2026-12-25T05:01:07.890Z",
       "document_binary_sha256": "da00d88f857ac928280e4affeb642ca3fece866c4138a689f9ded8ef1fd94938",
       "extracted_text_sha256": "bf8288368d1cc33b7a512ac9af5ec3a73a35924a63dfe328f575ccbfb6e81133"
     },
     "OK_IL_TC": {
       "source_key": "OK_IL_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_IL_TC_78edfa0b85.pdf",
-      "document_retrieved_at": "2026-12-24T05:18:21.627Z",
+      "document_retrieved_at": "2026-12-25T05:01:07.974Z",
       "document_binary_sha256": "aa0139ed2295e719d1bb929cd193cd96a796352cbcc001e61f5845288d8bf6f6",
       "extracted_text_sha256": "f533a531a655c22a52b0d3b0bde1bde28773ec0b0dcdb9c9c4bb84566e8d4789"
     },
     "ASP_HK_TC": {
       "source_key": "ASP_HK_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_HK_TC_974ad5c1ba.pdf",
-      "document_retrieved_at": "2026-12-24T05:18:21.724Z",
+      "document_retrieved_at": "2026-12-25T05:01:08.056Z",
       "document_binary_sha256": "fe1312ff3d69fbe6069e23f99528332242cf1450aa3ae6c3171cbe6e10fd2b6b",
       "extracted_text_sha256": "ed0d188482a6f1f54f8919c6671279ff6e72e6887fbd35f910c66c304f6852f1"
     },
     "ASP_KLN_TC": {
       "source_key": "ASP_KLN_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_KLN_TC_8c8e57432f.pdf",
-      "document_retrieved_at": "2026-12-24T05:18:21.840Z",
+      "document_retrieved_at": "2026-12-25T05:01:08.196Z",
       "document_binary_sha256": "7c79b24ed7a6ae93fe4f7342306450a009c3e55bbbc67e14d5b6e3f2cc4d8d91",
       "extracted_text_sha256": "556c689d62e1ffd0511b0730014adb22b2cc63cd0a2034df1a7a20ab87a51d0f"
     },
     "ASP_NT_TC": {
       "source_key": "ASP_NT_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_NT_TC_307f591507.pdf",
-      "document_retrieved_at": "2026-12-24T05:18:21.972Z",
+      "document_retrieved_at": "2026-12-25T05:01:08.452Z",
       "document_binary_sha256": "04dfbde684274d0b78d2b3855baab13dab3b0299fa862a15819d03aaad5ed9f6",
       "extracted_text_sha256": "5692f541036098c62727d84807af019f400d27f287cec9cce66430f002625167"
     },
     "ASP_ISLANDS_TC": {
       "source_key": "ASP_ISLANDS_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_Islands_TC_aa3d66b729.pdf",
-      "document_retrieved_at": "2026-12-24T05:18:22.053Z",
+      "document_retrieved_at": "2026-12-25T05:01:08.527Z",
       "document_binary_sha256": "95428401f3ca4a5d08f4aaea92e49cb2682c987660f89537210caa317e3d67ee",
       "extracted_text_sha256": "e2fba597e53d6f513c079e59329dc44617f2dd286411344f1e2ab95f5b9b4b4d"
     }

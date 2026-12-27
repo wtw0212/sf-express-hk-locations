@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-26 12:59 (HKT UTC+8)`
+> **Last Updated**: `2026-12-27 12:48 (HKT UTC+8)`
 
 ---
 
@@ -8,13 +8,13 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Previous total** | 1623 |
+| **Previous total** | 1622 |
 | **Current total** | 1622 |
 | **Stores** | 139 |
 | **Lockers** | 1036 |
 | **Partners** | 447 |
 | **Added** | 0 |
-| **Removed** | 1 |
+| **Removed** | 0 |
 | **Updated** | 0 |
 | **Unchanged** | 1622 |
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1623 | 1622 | -1 | -0.06% | previous_locations_feed | ✅ PASS |
+| total | 1622 | 1622 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| lockers | 1037 | 1036 | -1 | -0.1% | previous_locations_feed | ✅ PASS |
+| lockers | 1036 | 1036 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | partners | 447 | 447 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1619 | 1618 | -1 | -0.06% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1618 | 1617 | -1 | -0.06% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| tcCodes | 1618 | 1618 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1617 | 1617 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -102,9 +102,9 @@
 
 ---
 
-## Removed Locations (1)
+## Removed Locations (0)
 
-- `H852FE64P` [順豐智能櫃] 自助櫃 馬鞍山雲海 -- 香港馬鞍山雲海香海台地下1座側只供住戶使用*
+*(No removed locations)*
 
 ---
 

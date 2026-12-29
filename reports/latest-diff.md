@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-28 13:14 (HKT UTC+8)`
+> **Last Updated**: `2026-12-29 14:20 (HKT UTC+8)`
 
 ---
 
@@ -9,14 +9,14 @@
 | Metric | Count |
 | :--- | :--- |
 | **Previous total** | 1622 |
-| **Current total** | 1622 |
+| **Current total** | 1617 |
 | **Stores** | 139 |
-| **Lockers** | 1036 |
-| **Partners** | 447 |
+| **Lockers** | 1032 |
+| **Partners** | 446 |
 | **Added** | 0 |
-| **Removed** | 0 |
+| **Removed** | 5 |
 | **Updated** | 0 |
-| **Unchanged** | 1622 |
+| **Unchanged** | 1617 |
 
 ---
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1622 | 1622 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| total | 1622 | 1617 | -5 | -0.31% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| lockers | 1036 | 1036 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| partners | 447 | 447 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1618 | 1618 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1617 | 1617 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| lockers | 1036 | 1032 | -4 | -0.39% | previous_locations_feed | ✅ PASS |
+| partners | 447 | 446 | -1 | -0.22% | previous_locations_feed | ✅ PASS |
+| tcCodes | 1618 | 1613 | -5 | -0.31% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1617 | 1612 | -5 | -0.31% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -39,8 +39,8 @@
 | :--- | :--- |
 | TC API areas | 112/112 succeeded |
 | EN API areas | 112/112 succeeded |
-| TC unique codes | 1618 |
-| EN unique codes | 1617 |
+| TC unique codes | 1613 |
+| EN unique codes | 1612 |
 | Partner PDF HTTP Success | 8/8 |
 | Partner PDF Parser Completed | 8/8 |
 | Partner PDF Semantic Success | 5/8 |
@@ -50,9 +50,9 @@
 | PDF Quarantine Ratio | 2.6% |
 | SSR records | 190 |
 | Bilingual match rate | 99.9% |
-| District resolved | 1622 |
+| District resolved | 1617 |
 | District unresolved | 0 |
-| With English data | 1617 |
+| With English data | 1612 |
 | Missing English | 5 |
 
 ---
@@ -63,7 +63,7 @@
 | :--- | :--- |
 | **Pipeline Blocking Errors** | 0 |
 | **Pipeline Execution Warnings** | 5 |
-| **Record Quality Warnings** | 243 |
+| **Record Quality Warnings** | 242 |
 | **Record Quality Info Flags** | 60 |
 | **Record Quality Errors** | 0 |
 
@@ -73,7 +73,7 @@
 
 | Flag Type | Count |
 | :--- | :--- |
-| SOURCE_TC_EN_STREET_NUMBER_CONFLICT | 93 |
+| SOURCE_TC_EN_STREET_NUMBER_CONFLICT | 92 |
 | ENGLISH_FIELD_CONTAINS_CJK | 85 |
 | ADMIN_DISTRICT_ALIAS_APPLIED | 42 |
 | SOURCE_TC_EN_UNIT_CONFLICT | 38 |
@@ -102,9 +102,13 @@
 
 ---
 
-## Removed Locations (0)
+## Removed Locations (5)
 
-*(No removed locations)*
+- `852GE3002` [順豐合作點] 合作點 天空之城 -- 荃灣西樓角路202-216號荃昌中心昌寧商場地下G21號鋪 天空之城*
+- `H852PB71P` [順豐智能櫃] 自助櫃 小西灣富景花園商場 -- 小西灣富景花園商場地下*
+- `H852UA60P` [順豐智能櫃] 自助櫃 元朗金龍樓商場(一號櫃) -- 元朗金龍樓商場地下走廊一號櫃*
+- `H852UA84P` [順豐智能櫃] 自助櫃 元朗福星樓(365 Laundry) -- 元朗大陂頭徑14-24號福星樓地下洗衣店內*
+- `H852UV03P` [順豐智能櫃] 自助櫃 錦田波地路101號(LaundrYup)(二號櫃) -- 元朗區錦田波地路101號地下(LaundrYup洗衣店)(二號櫃)*
 
 ---
 

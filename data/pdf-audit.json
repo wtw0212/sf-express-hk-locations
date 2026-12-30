@@ -1,82 +1,82 @@
 {
-  "source_retrieved_at": "2026-12-29 14:20 (HKT UTC+8)",
-  "generated_at": "2026-12-29 14:20 (HKT UTC+8)",
+  "source_retrieved_at": "2026-12-30 13:26 (HKT UTC+8)",
+  "generated_at": "2026-12-30 13:26 (HKT UTC+8)",
   "documents": {
     "OK_HK_TC": {
       "source_key": "OK_HK_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_HK_TC_810b70d735.pdf",
-      "document_retrieved_at": "2026-12-29T06:21:02.979Z",
+      "document_retrieved_at": "2026-12-30T05:27:55.496Z",
       "document_binary_sha256": "cd9b96cd41100445ab43de312613972d8a0c85dce9eac4e9146e5070fbf22ec5",
       "extracted_text_sha256": "205d17171e6d127fed658e4bcdee0266311a3d0719cfbc4cc4fb61fa18b463d1"
     },
     "OK_KLN_TC": {
       "source_key": "OK_KLN_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_KLN_TC_fb9d070cdb.pdf",
-      "document_retrieved_at": "2026-12-29T06:21:03.155Z",
+      "document_retrieved_at": "2026-12-30T05:27:55.669Z",
       "document_binary_sha256": "a766e456c40e0736f7553bbcdccf69d1fe7af534ff65feadaa690b16ea7dcddb",
       "extracted_text_sha256": "9441a64fa0c82edc6bb2f6f41a38d55a790596a83822361d2ca21f2d362f663f"
     },
     "OK_NT_TC": {
       "source_key": "OK_NT_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_NT_TC_6df1516024.pdf",
-      "document_retrieved_at": "2026-12-29T06:21:03.405Z",
+      "document_retrieved_at": "2026-12-30T05:27:56.055Z",
       "document_binary_sha256": "da00d88f857ac928280e4affeb642ca3fece866c4138a689f9ded8ef1fd94938",
       "extracted_text_sha256": "bf8288368d1cc33b7a512ac9af5ec3a73a35924a63dfe328f575ccbfb6e81133"
     },
     "OK_IL_TC": {
       "source_key": "OK_IL_TC",
       "source_url": "https://hk.sf-express.com/uploads/OK_IL_TC_78edfa0b85.pdf",
-      "document_retrieved_at": "2026-12-29T06:21:03.488Z",
+      "document_retrieved_at": "2026-12-30T05:27:56.137Z",
       "document_binary_sha256": "aa0139ed2295e719d1bb929cd193cd96a796352cbcc001e61f5845288d8bf6f6",
       "extracted_text_sha256": "f533a531a655c22a52b0d3b0bde1bde28773ec0b0dcdb9c9c4bb84566e8d4789"
     },
     "ASP_HK_TC": {
       "source_key": "ASP_HK_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_HK_TC_974ad5c1ba.pdf",
-      "document_retrieved_at": "2026-12-29T06:21:03.618Z",
+      "document_retrieved_at": "2026-12-30T05:27:56.506Z",
       "document_binary_sha256": "fe1312ff3d69fbe6069e23f99528332242cf1450aa3ae6c3171cbe6e10fd2b6b",
       "extracted_text_sha256": "ed0d188482a6f1f54f8919c6671279ff6e72e6887fbd35f910c66c304f6852f1"
     },
     "ASP_KLN_TC": {
       "source_key": "ASP_KLN_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_KLN_TC_8c8e57432f.pdf",
-      "document_retrieved_at": "2026-12-29T06:21:03.755Z",
+      "document_retrieved_at": "2026-12-30T05:27:56.645Z",
       "document_binary_sha256": "7c79b24ed7a6ae93fe4f7342306450a009c3e55bbbc67e14d5b6e3f2cc4d8d91",
       "extracted_text_sha256": "556c689d62e1ffd0511b0730014adb22b2cc63cd0a2034df1a7a20ab87a51d0f"
     },
     "ASP_NT_TC": {
       "source_key": "ASP_NT_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_NT_TC_307f591507.pdf",
-      "document_retrieved_at": "2026-12-29T06:21:03.915Z",
+      "document_retrieved_at": "2026-12-30T05:27:56.802Z",
       "document_binary_sha256": "04dfbde684274d0b78d2b3855baab13dab3b0299fa862a15819d03aaad5ed9f6",
       "extracted_text_sha256": "5692f541036098c62727d84807af019f400d27f287cec9cce66430f002625167"
     },
     "ASP_ISLANDS_TC": {
       "source_key": "ASP_ISLANDS_TC",
       "source_url": "https://hk.sf-express.com/uploads/ASP_Islands_TC_aa3d66b729.pdf",
-      "document_retrieved_at": "2026-12-29T06:21:04.019Z",
+      "document_retrieved_at": "2026-12-30T05:27:56.889Z",
       "document_binary_sha256": "95428401f3ca4a5d08f4aaea92e49cb2682c987660f89537210caa317e3d67ee",
       "extracted_text_sha256": "e2fba597e53d6f513c079e59329dc44617f2dd286411344f1e2ab95f5b9b4b4d"
     }
   },
   "summary": {
     "parsed_pdf_record_count": 413,
-    "api_pdf_conflict_count": 404,
-    "api_pdf_difference_count": 404,
+    "api_pdf_conflict_count": 403,
+    "api_pdf_difference_count": 403,
     "reviewed_pdf_drift_count": 0,
     "entry_classification_counts": {
-      "semantic_conflict": 404,
+      "semantic_conflict": 403,
       "name_specificity_difference": 0,
       "formatting_difference": 0,
       "equivalent_difference": 0
     },
     "field_classification_counts": {
-      "semantic_conflict": 874,
+      "semantic_conflict": 871,
       "name_specificity_difference": 205,
       "formatting_difference": 1,
       "equivalent_difference": 127
     },
-    "new_pdf_only_candidate_count": 7,
+    "new_pdf_only_candidate_count": 8,
     "missing_reviewed_record_count": 0,
     "quarantined_record_count": 11
   },
@@ -12410,43 +12410,6 @@
       }
     },
     {
-      "code": "852BA3017",
-      "api_name": "合作店 竣富自提點",
-      "pdf_name": "石硤尾竣富自提點",
-      "api_address": "九龍石硤尾耀東街22號後座地下 竣富自提點 午休時間周一至五16:00-18:00*",
-      "pdf_address": "九龍石硤尾耀東街22號後座地下",
-      "api_business_hours": "11:00-21:00 周六:12:30-19:30 周日:12:30-19:30",
-      "pdf_business_hours": "星期一至五:11:00-21:00 (16:00-18:00 OFF) 星期六、星期日：12:30-19:30 公眾假期:休息",
-      "differing_fields": [
-        "name",
-        "address",
-        "business_hours"
-      ],
-      "classification": "semantic_conflict",
-      "comparison": {
-        "name": {
-          "canonical": "合作店 竣富自提點",
-          "pdf": "石硤尾竣富自提點",
-          "classification": "semantic_conflict"
-        },
-        "address": {
-          "canonical": "九龍石硤尾耀東街22號後座地下 竣富自提點 午休時間周一至五16:00-18:00*",
-          "pdf": "九龍石硤尾耀東街22號後座地下",
-          "classification": "semantic_conflict"
-        },
-        "business_hours": {
-          "canonical": "11:00-21:00 周六:12:30-19:30 周日:12:30-19:30",
-          "pdf": "星期一至五:11:00-21:00 (16:00-18:00 OFF) 星期六、星期日：12:30-19:30 公眾假期:休息",
-          "classification": "semantic_conflict"
-        }
-      },
-      "document_id": "ASP_KLN_TC",
-      "parser_location": {
-        "row_index": 24,
-        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 石硤尾竣富自提點852BA3017九龍石硤尾耀東街22號後座地下^852BA3017^取件 星期一至五:11:00-21:00 (16:00-18:00 OFF) 星期六、星期日：12:30-19:30 公眾假期:休息"
-      }
-    },
-    {
       "code": "852CH3001",
       "api_name": "合作點 速豹物流",
       "pdf_name": "順利速豹物流",
@@ -15065,6 +15028,19 @@
       "parser_location": {
         "row_index": 5,
         "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 黃大仙醉Chill852J3006 九龍黃大仙龍翔道136號黃大仙上邨黃大仙中心北館 二樓N210B號舖^852J3006^ 取件 星期一至日: 12:00-20:00 公眾假期: 休息"
+      }
+    },
+    {
+      "code": "852BA3017",
+      "name": "石硤尾竣富自提點",
+      "address": "九龍石硤尾耀東街22號後座地下",
+      "district": null,
+      "sub_district": "石硤尾",
+      "business_hours": "星期一至五:11:00-21:00 (16:00-18:00 OFF) 星期六、星期日：12:30-19:30 公眾假期:休息",
+      "document_id": "ASP_KLN_TC",
+      "parser_location": {
+        "row_index": 24,
+        "raw_row": "體積: 53 x 32 x 23 cm 重量: 15公斤或以下 石硤尾竣富自提點852BA3017九龍石硤尾耀東街22號後座地下^852BA3017^取件 星期一至五:11:00-21:00 (16:00-18:00 OFF) 星期六、星期日：12:30-19:30 公眾假期:休息"
       }
     },
     {

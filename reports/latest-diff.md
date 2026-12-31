@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2026-12-30 13:26 (HKT UTC+8)`
+> **Last Updated**: `2026-12-31 13:28 (HKT UTC+8)`
 
 ---
 
@@ -8,13 +8,13 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Previous total** | 1617 |
+| **Previous total** | 1616 |
 | **Current total** | 1616 |
 | **Stores** | 139 |
 | **Lockers** | 1032 |
 | **Partners** | 445 |
 | **Added** | 0 |
-| **Removed** | 1 |
+| **Removed** | 0 |
 | **Updated** | 0 |
 | **Unchanged** | 1616 |
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1617 | 1616 | -1 | -0.06% | previous_locations_feed | ✅ PASS |
+| total | 1616 | 1616 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | lockers | 1032 | 1032 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| partners | 446 | 445 | -1 | -0.22% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1613 | 1612 | -1 | -0.06% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1612 | 1611 | -1 | -0.06% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| partners | 445 | 445 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| tcCodes | 1612 | 1612 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1611 | 1611 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -102,9 +102,9 @@
 
 ---
 
-## Removed Locations (1)
+## Removed Locations (0)
 
-- `852BA3017` [順豐合作點] 合作店 竣富自提點 -- 九龍石硤尾耀東街22號後座地下 竣富自提點 午休時間周一至五16:00-18:00*
+*(No removed locations)*
 
 ---
 

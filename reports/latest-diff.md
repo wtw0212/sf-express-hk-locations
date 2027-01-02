@@ -1,6 +1,6 @@
 # SF Express HK Location Sync Report
 
-> **Last Updated**: `2027-01-01 13:49 (HKT UTC+8)`
+> **Last Updated**: `2027-01-02 13:16 (HKT UTC+8)`
 
 ---
 
@@ -8,13 +8,13 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Previous total** | 1616 |
+| **Previous total** | 1615 |
 | **Current total** | 1615 |
 | **Stores** | 139 |
 | **Lockers** | 1032 |
 | **Partners** | 444 |
 | **Added** | 0 |
-| **Removed** | 1 |
+| **Removed** | 0 |
 | **Updated** | 0 |
 | **Unchanged** | 1615 |
 
@@ -24,12 +24,12 @@
 
 | Category | Previous | Current | Delta | Delta % | Baseline Source | Gate Result |
 | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
-| total | 1616 | 1615 | -1 | -0.06% | previous_locations_feed | ✅ PASS |
+| total | 1615 | 1615 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | stores | 139 | 139 | +0 | +0% | previous_locations_feed | ✅ PASS |
 | lockers | 1032 | 1032 | +0 | +0% | previous_locations_feed | ✅ PASS |
-| partners | 445 | 444 | -1 | -0.22% | previous_locations_feed | ✅ PASS |
-| tcCodes | 1612 | 1611 | -1 | -0.06% | previous_metadata.coverage.tc_record_count | ✅ PASS |
-| enCodes | 1611 | 1610 | -1 | -0.06% | previous_metadata.coverage.en_record_count | ✅ PASS |
+| partners | 444 | 444 | +0 | +0% | previous_locations_feed | ✅ PASS |
+| tcCodes | 1611 | 1611 | +0 | +0% | previous_metadata.coverage.tc_record_count | ✅ PASS |
+| enCodes | 1610 | 1610 | +0 | +0% | previous_metadata.coverage.en_record_count | ✅ PASS |
 
 ---
 
@@ -62,7 +62,7 @@
 | Metric | Count |
 | :--- | :--- |
 | **Pipeline Blocking Errors** | 0 |
-| **Pipeline Execution Warnings** | 6 |
+| **Pipeline Execution Warnings** | 5 |
 | **Record Quality Warnings** | 241 |
 | **Record Quality Info Flags** | 59 |
 | **Record Quality Errors** | 0 |
@@ -86,13 +86,12 @@
 
 ---
 
-## Pipeline Execution Warnings (6)
+## Pipeline Execution Warnings (5)
 
 - ⚠️ Partner PDF overall quarantine ratio 2.6% exceeds warning threshold 1% (11/423 quarantined)
 - ⚠️ Partner PDF 'OK_KLN_TC' quarantine ratio 6.7% exceeds warning threshold 1%
 - ⚠️ Partner PDF 'ASP_HK_TC' quarantine ratio 4.8% exceeds warning threshold 1%
 - ⚠️ Partner PDF 'ASP_NT_TC' quarantine ratio 4.9% exceeds warning threshold 1%
-- ⚠️ [Audit warning] Partner PDF 'ASP_ISLANDS_TC' valid record count dropped by 25.0% (4 -> 3), threshold: 15%
 - ⚠️ Quarantined 4 corrupted or ambiguous partner PDF records (reasons: SERVICE_CODE_MISMATCH)
 
 ---
@@ -103,9 +102,9 @@
 
 ---
 
-## Removed Locations (1)
+## Removed Locations (0)
 
-- `852Q3001` [順豐合作點] 合作點 利源便利店 -- 南丫島榕樹灣大街27號地下 利源便利店*
+*(No removed locations)*
 
 ---
 
